@@ -11,6 +11,7 @@
 > **Live Interactive App (Zero Login, 100% Client-Side WASM):** **[https://jim-wu-coder.github.io/pawbridge-my/](https://jim-wu-coder.github.io/pawbridge-my/)**
 > **Public Kaggle Reproducible Pipeline (185.40s · 0 Errors):** **[https://www.kaggle.com/code/jimx1p3/pawbridge-my-reproducible-pipeline](https://www.kaggle.com/code/jimx1p3/pawbridge-my-reproducible-pipeline)**
 > **Companion Frozen ONNX Dataset (SHA-256 Verified):** **[https://www.kaggle.com/datasets/jimx1p3/pawbridge-my-frozen-onnx](https://www.kaggle.com/datasets/jimx1p3/pawbridge-my-frozen-onnx)**
+> **2m35s Walkthrough Video (YouTube):** **[https://youtu.be/2jcsrbbEmVs](https://youtu.be/2jcsrbbEmVs)**
 
 ---
 
