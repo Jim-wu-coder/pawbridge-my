@@ -1,0 +1,26 @@
+# Dependencies & build outputs
+node_modules/
+web/node_modules/
+web/dist/
+dist/
+*.tsbuildinfo
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Raw Kaggle competition CSVs & local dataset dumps (never committed)
+data/
+*.csv
+*.parquet
+*.zip
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*

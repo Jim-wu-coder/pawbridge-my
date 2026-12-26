@@ -1,0 +1,659 @@
+{
+  "schema_version": "phase2-blind-holdout-final-v1",
+  "unboxed_utc": "2026-12-26T03:53:56.206516+00:00",
+  "runtime_seconds": 1.15,
+  "governance_attestation": "Single-shot final evaluation on locked 15% Blind Holdouts and fresh unseen seed=9999 adversarial benchmark using frozen ONNX models verified via pre-unbox SHA-256 digests. Zero hyperparameter retuning, threshold adjustment, or calibration refitting occurred after unboxing.",
+  "frozen_onnx_sha256_audit": {
+    "total_4model_bytes": 3260894,
+    "total_4model_mb": 3.1098,
+    "matches_pre_unbox_feature_spec": true,
+    "models": {
+      "model_a_long_stay_risk.onnx": {
+        "relative_path": "artifacts/onnx/model_a_long_stay_risk.onnx",
+        "size_bytes": 240555,
+        "size_kb": 234.92,
+        "size_mb": 0.2294,
+        "sha256": "71940cb02bec123aeacc388de78e188eed7fa1f3fb7fe911f417fd6de0b14d2b"
+      },
+      "model_c_pawpularity.onnx": {
+        "relative_path": "artifacts/onnx/model_c_pawpularity.onnx",
+        "size_bytes": 354,
+        "size_kb": 0.35,
+        "size_mb": 0.0003,
+        "sha256": "35e3628339e6ecc23f0c7732c1da655f42ff434779dda8b237e9d84c2b9d242e"
+      },
+      "model_c_vision_int8.onnx": {
+        "relative_path": "artifacts/onnx/model_c_vision_int8.onnx",
+        "size_bytes": 2946782,
+        "size_kb": 2877.72,
+        "size_mb": 2.8103,
+        "sha256": "b37b65e0045902a121020cb4ffe795ba046243345bcc02c7707358861d7da75b"
+      },
+      "model_d_anti_abuse.onnx": {
+        "relative_path": "artifacts/onnx/model_d_anti_abuse.onnx",
+        "size_bytes": 73203,
+        "size_kb": 71.49,
+        "size_mb": 0.0698,
+        "sha256": "4b00c534e07a7caeedb858467aeaab8702b64fe23eec89ebfccf1b81f84b95a4"
+      }
+    }
+  },
+  "model_a_adoption_blind_holdout": {
+    "rows": 2142,
+    "dev_rows": 12851,
+    "unique_rescuers_blind": 780,
+    "unique_rescuers_dev": 4815,
+    "rescuer_id_overlap_dev_vs_blind": 0,
+    "metrics": {
+      "roc_auc": 0.74303,
+      "pr_auc": 0.5161,
+      "log_loss": 0.51716,
+      "brier_score": 0.17136,
+      "ece_10bin": 0.01998
+    },
+    "dev_cv_reference": {
+      "pooled_oof_roc_auc": 0.75271,
+      "fold_mean_roc_auc": 0.75391,
+      "fold_std_roc_auc": 0.02632,
+      "pr_auc": 0.54188,
+      "brier_score": 0.1678,
+      "ece_10bin": 0.00491,
+      "gate4_label_shuffle_roc_auc": 0.49288
+    },
+    "delta_blind_minus_dev_pooled": {
+      "roc_auc": -0.00968,
+      "pr_auc": -0.02578,
+      "brier_score": 0.00356,
+      "ece_10bin": 0.01507
+    },
+    "prioritization_lift": {
+      "overall_blind_long_stay_rate": 0.2796,
+      "top_10pct_count": 214,
+      "top_10pct_actual_long_stay_rate": 0.6168,
+      "top_10pct_lift_x": 2.21,
+      "top_10pct_capture_of_all_long_stay_pct": 22.04,
+      "top_20pct_count": 428,
+      "top_20pct_actual_long_stay_rate": 0.5514,
+      "top_20pct_lift_x": 1.97,
+      "top_20pct_capture_of_all_long_stay_pct": 39.4,
+      "top_30pct_count": 642,
+      "top_30pct_actual_long_stay_rate": 0.5156,
+      "top_30pct_lift_x": 1.84,
+      "top_30pct_capture_of_all_long_stay_pct": 55.26
+    },
+    "care_cost_gap_myr": {
+      "spearman_prob_vs_actual_speed_anchor": 0.3283,
+      "blind_median_expected_days": 52.3,
+      "blind_median_total_care_gap_myr": 322.7,
+      "blind_top20pct_risk_median_care_gap_myr": 605.1,
+      "blind_top20pct_risk_mean_care_gap_myr": 615.4
+    },
+    "reliability_10bin": [
+      {
+        "bin": 0,
+        "range": [
+          0.0,
+          0.1
+        ],
+        "count": 341,
+        "mean_pred_prob": 0.07333,
+        "actual_rate": 0.08798,
+        "abs_gap": 0.01465
+      },
+      {
+        "bin": 1,
+        "range": [
+          0.1,
+          0.2
+        ],
+        "count": 684,
+        "mean_pred_prob": 0.14356,
+        "actual_rate": 0.15205,
+        "abs_gap": 0.00848
+      },
+      {
+        "bin": 2,
+        "range": [
+          0.2,
+          0.3
+        ],
+        "count": 352,
+        "mean_pred_prob": 0.24685,
+        "actual_rate": 0.27557,
+        "abs_gap": 0.02872
+      },
+      {
+        "bin": 3,
+        "range": [
+          0.3,
+          0.4
+        ],
+        "count": 263,
+        "mean_pred_prob": 0.34697,
+        "actual_rate": 0.36502,
+        "abs_gap": 0.01805
+      },
+      {
+        "bin": 4,
+        "range": [
+          0.4,
+          0.5
+        ],
+        "count": 216,
+        "mean_pred_prob": 0.44488,
+        "actual_rate": 0.48611,
+        "abs_gap": 0.04123
+      },
+      {
+        "bin": 5,
+        "range": [
+          0.5,
+          0.6
+        ],
+        "count": 150,
+        "mean_pred_prob": 0.54684,
+        "actual_rate": 0.52,
+        "abs_gap": 0.02684
+      },
+      {
+        "bin": 6,
+        "range": [
+          0.6,
+          0.7
+        ],
+        "count": 102,
+        "mean_pred_prob": 0.64917,
+        "actual_rate": 0.65686,
+        "abs_gap": 0.0077
+      },
+      {
+        "bin": 7,
+        "range": [
+          0.7,
+          0.8
+        ],
+        "count": 29,
+        "mean_pred_prob": 0.73722,
+        "actual_rate": 0.65517,
+        "abs_gap": 0.08205
+      },
+      {
+        "bin": 8,
+        "range": [
+          0.8,
+          0.9
+        ],
+        "count": 5,
+        "mean_pred_prob": 0.81126,
+        "actual_rate": 0.6,
+        "abs_gap": 0.21126
+      },
+      {
+        "bin": 9,
+        "range": [
+          0.9,
+          1.0
+        ],
+        "count": 0,
+        "mean_pred_prob": null,
+        "actual_rate": null,
+        "abs_gap": null
+      }
+    ],
+    "subgroup_audit": {
+      "by_species": [
+        {
+          "subgroup": "Cat",
+          "n": 885,
+          "actual_long_stay_rate": 0.2825,
+          "mean_pred_prob": 0.2538,
+          "calibration_bias_pred_minus_actual": -0.0287,
+          "roc_auc": 0.7587,
+          "brier_score": 0.1696,
+          "ece_10bin": 0.0346
+        },
+        {
+          "subgroup": "Dog",
+          "n": 1257,
+          "actual_long_stay_rate": 0.2776,
+          "mean_pred_prob": 0.2756,
+          "calibration_bias_pred_minus_actual": -0.002,
+          "roc_auc": 0.7334,
+          "brier_score": 0.1726,
+          "ece_10bin": 0.0278
+        }
+      ],
+      "by_coat_color": [
+        {
+          "subgroup": "Black",
+          "n": 1075,
+          "actual_long_stay_rate": 0.2763,
+          "mean_pred_prob": 0.2638,
+          "calibration_bias_pred_minus_actual": -0.0125,
+          "roc_auc": 0.7476,
+          "brier_score": 0.1692,
+          "ece_10bin": 0.0293
+        },
+        {
+          "subgroup": "Brown",
+          "n": 537,
+          "actual_long_stay_rate": 0.2886,
+          "mean_pred_prob": 0.284,
+          "calibration_bias_pred_minus_actual": -0.0047,
+          "roc_auc": 0.7377,
+          "brier_score": 0.1779,
+          "ece_10bin": 0.0455
+        },
+        {
+          "subgroup": "Light/Other",
+          "n": 530,
+          "actual_long_stay_rate": 0.2774,
+          "mean_pred_prob": 0.2548,
+          "calibration_bias_pred_minus_actual": -0.0225,
+          "roc_auc": 0.7415,
+          "brier_score": 0.1691,
+          "ece_10bin": 0.0597
+        }
+      ],
+      "by_rescuer_size_blind": [
+        {
+          "subgroup": "1 pet (solo)",
+          "n": 520,
+          "actual_long_stay_rate": 0.4462,
+          "mean_pred_prob": 0.3302,
+          "calibration_bias_pred_minus_actual": -0.1159,
+          "roc_auc": 0.6853,
+          "brier_score": 0.2381,
+          "ece_10bin": 0.1235
+        },
+        {
+          "subgroup": "2-5 pets",
+          "n": 558,
+          "actual_long_stay_rate": 0.2778,
+          "mean_pred_prob": 0.2838,
+          "calibration_bias_pred_minus_actual": 0.006,
+          "roc_auc": 0.6909,
+          "brier_score": 0.185,
+          "ece_10bin": 0.0376
+        },
+        {
+          "subgroup": "6-20 pets",
+          "n": 416,
+          "actual_long_stay_rate": 0.238,
+          "mean_pred_prob": 0.2492,
+          "calibration_bias_pred_minus_actual": 0.0112,
+          "roc_auc": 0.7885,
+          "brier_score": 0.141,
+          "ece_10bin": 0.058
+        },
+        {
+          "subgroup": "21-50 pets",
+          "n": 325,
+          "actual_long_stay_rate": 0.24,
+          "mean_pred_prob": 0.2529,
+          "calibration_bias_pred_minus_actual": 0.0129,
+          "roc_auc": 0.7341,
+          "brier_score": 0.1601,
+          "ece_10bin": 0.0305
+        },
+        {
+          "subgroup": "51+ pets (shelter)",
+          "n": 323,
+          "actual_long_stay_rate": 0.1084,
+          "mean_pred_prob": 0.1708,
+          "calibration_bias_pred_minus_actual": 0.0624,
+          "roc_auc": 0.7352,
+          "brier_score": 0.0907,
+          "ece_10bin": 0.0703
+        }
+      ],
+      "by_state": [
+        {
+          "subgroup": "Johor",
+          "n": 46,
+          "actual_long_stay_rate": 0.2391,
+          "mean_pred_prob": 0.3205,
+          "calibration_bias_pred_minus_actual": 0.0813,
+          "roc_auc": 0.6779,
+          "brier_score": 0.1874,
+          "ece_10bin": 0.1347
+        },
+        {
+          "subgroup": "Kuala Lumpur",
+          "n": 463,
+          "actual_long_stay_rate": 0.2829,
+          "mean_pred_prob": 0.3015,
+          "calibration_bias_pred_minus_actual": 0.0186,
+          "roc_auc": 0.7617,
+          "brier_score": 0.1696,
+          "ece_10bin": 0.0384
+        },
+        {
+          "subgroup": "Other States",
+          "n": 54,
+          "actual_long_stay_rate": 0.4815,
+          "mean_pred_prob": 0.369,
+          "calibration_bias_pred_minus_actual": -0.1125,
+          "roc_auc": 0.6827,
+          "brier_score": 0.2408,
+          "ece_10bin": 0.2082
+        },
+        {
+          "subgroup": "Perak",
+          "n": 65,
+          "actual_long_stay_rate": 0.3846,
+          "mean_pred_prob": 0.3526,
+          "calibration_bias_pred_minus_actual": -0.032,
+          "roc_auc": 0.673,
+          "brier_score": 0.2192,
+          "ece_10bin": 0.0951
+        },
+        {
+          "subgroup": "Pulau Pinang",
+          "n": 75,
+          "actual_long_stay_rate": 0.4667,
+          "mean_pred_prob": 0.3245,
+          "calibration_bias_pred_minus_actual": -0.1421,
+          "roc_auc": 0.745,
+          "brier_score": 0.229,
+          "ece_10bin": 0.1585
+        },
+        {
+          "subgroup": "Selangor",
+          "n": 1439,
+          "actual_long_stay_rate": 0.2578,
+          "mean_pred_prob": 0.2429,
+          "calibration_bias_pred_minus_actual": -0.0149,
+          "roc_auc": 0.7368,
+          "brier_score": 0.1637,
+          "ece_10bin": 0.0194
+        }
+      ],
+      "by_age_group": [
+        {
+          "subgroup": "0-2m (baby)",
+          "n": 884,
+          "actual_long_stay_rate": 0.1686,
+          "mean_pred_prob": 0.159,
+          "calibration_bias_pred_minus_actual": -0.0096,
+          "roc_auc": 0.6874,
+          "brier_score": 0.13,
+          "ece_10bin": 0.018
+        },
+        {
+          "subgroup": "3-6m (juvenile)",
+          "n": 596,
+          "actual_long_stay_rate": 0.3054,
+          "mean_pred_prob": 0.2894,
+          "calibration_bias_pred_minus_actual": -0.016,
+          "roc_auc": 0.7181,
+          "brier_score": 0.1874,
+          "ece_10bin": 0.0269
+        },
+        {
+          "subgroup": "7-12m (young)",
+          "n": 272,
+          "actual_long_stay_rate": 0.4191,
+          "mean_pred_prob": 0.4085,
+          "calibration_bias_pred_minus_actual": -0.0106,
+          "roc_auc": 0.6435,
+          "brier_score": 0.2305,
+          "ece_10bin": 0.089
+        },
+        {
+          "subgroup": "13-36m (adult)",
+          "n": 258,
+          "actual_long_stay_rate": 0.4612,
+          "mean_pred_prob": 0.4125,
+          "calibration_bias_pred_minus_actual": -0.0488,
+          "roc_auc": 0.7243,
+          "brier_score": 0.2135,
+          "ece_10bin": 0.1017
+        },
+        {
+          "subgroup": "37m+ (mature/senior)",
+          "n": 132,
+          "actual_long_stay_rate": 0.2652,
+          "mean_pred_prob": 0.3074,
+          "calibration_bias_pred_minus_actual": 0.0422,
+          "roc_auc": 0.7196,
+          "brier_score": 0.1716,
+          "ece_10bin": 0.0726
+        }
+      ]
+    }
+  },
+  "model_b_counterfactual_blind_holdout": {
+    "evaluation_mode": "Frozen Dev-trained Platt-calibrated ONNX evaluated on untouched 15% Blind Holdout",
+    "levers": [
+      {
+        "lever": "photos_0_to_5",
+        "eligible_holdout_listings": 40,
+        "eligible_share_pct": 1.87,
+        "mean_base_long_stay_prob": 0.5646,
+        "mean_new_long_stay_prob": 0.222,
+        "mean_delta_prob": -0.3426,
+        "median_delta_prob": -0.331,
+        "pct_listings_improved": 100.0,
+        "mean_expected_days_saved": 42.21,
+        "mean_care_cost_saved_myr": 225.32,
+        "note": "Adding 5 clear photos to photo-less listings."
+      },
+      {
+        "lever": "photos_1_4_to_5",
+        "eligible_holdout_listings": 1424,
+        "eligible_share_pct": 66.48,
+        "mean_base_long_stay_prob": 0.2887,
+        "mean_new_long_stay_prob": 0.2378,
+        "mean_delta_prob": -0.0509,
+        "median_delta_prob": -0.0387,
+        "pct_listings_improved": 95.58,
+        "mean_expected_days_saved": 6.27,
+        "mean_care_cost_saved_myr": 34.98,
+        "note": "Expanding sparse 1-4 photo galleries to 5 photos."
+      },
+      {
+        "lever": "copy_and_name_completeness",
+        "eligible_holdout_listings": 985,
+        "eligible_share_pct": 45.99,
+        "mean_base_long_stay_prob": 0.2694,
+        "mean_new_long_stay_prob": 0.2174,
+        "mean_delta_prob": -0.052,
+        "median_delta_prob": -0.0372,
+        "pct_listings_improved": 87.01,
+        "mean_expected_days_saved": 6.4,
+        "mean_care_cost_saved_myr": 34.86,
+        "note": "Adding a real name + structured 280-char story (personality, vet cue, contact)."
+      },
+      {
+        "lever": "resolve_medical_not_sure_uncertainty",
+        "eligible_holdout_listings": 313,
+        "eligible_share_pct": 14.61,
+        "mean_base_long_stay_prob": 0.3543,
+        "mean_new_long_stay_prob": 0.3069,
+        "mean_delta_prob": -0.0474,
+        "median_delta_prob": -0.0354,
+        "pct_listings_improved": 84.98,
+        "mean_expected_days_saved": 5.83,
+        "mean_care_cost_saved_myr": 31.58,
+        "note": "Clearing 'Not Sure' medical blanks via verified vet-clinic check-in."
+      },
+      {
+        "lever": "dewormed_milestone_to_yes",
+        "eligible_holdout_listings": 927,
+        "eligible_share_pct": 43.28,
+        "mean_base_long_stay_prob": 0.2704,
+        "mean_new_long_stay_prob": 0.2675,
+        "mean_delta_prob": -0.0028,
+        "median_delta_prob": -0.0022,
+        "pct_listings_improved": 61.7,
+        "mean_expected_days_saved": 0.35,
+        "mean_care_cost_saved_myr": 1.69,
+        "note": "Completing RM 15 deworming milestone."
+      },
+      {
+        "lever": "vaccinated_milestone_age_ge6m_observational",
+        "eligible_holdout_listings": 307,
+        "eligible_share_pct": 14.33,
+        "mean_base_long_stay_prob": 0.3842,
+        "mean_new_long_stay_prob": 0.3875,
+        "mean_delta_prob": 0.0033,
+        "median_delta_prob": 0.0019,
+        "pct_listings_improved": 39.41,
+        "mean_expected_days_saved": -0.41,
+        "mean_care_cost_saved_myr": -3.0,
+        "note": "Honest observational confounding check on shelter-tenure vaccination selection."
+      },
+      {
+        "lever": "combined_actionable_package",
+        "eligible_holdout_listings": 1865,
+        "eligible_share_pct": 87.07,
+        "mean_base_long_stay_prob": 0.275,
+        "mean_new_long_stay_prob": 0.2036,
+        "mean_delta_prob": -0.0713,
+        "median_delta_prob": -0.0445,
+        "pct_listings_improved": 89.92,
+        "mean_expected_days_saved": 8.79,
+        "mean_care_cost_saved_myr": 48.39,
+        "note": "Combined Photos>=5 + Copy/Name + Vet Transparency + Dewormed (safe levers only)."
+      }
+    ],
+    "sterilization_and_vaccine_confounding_audit": {
+      "eligible_age_ge6m_unsterilized_n": 298,
+      "naive_sterilized_counterfactual_delta_prob": 0.0361,
+      "confirms_reverse_causality_on_holdout": true
+    }
+  },
+  "model_c_pawpularity_blind_holdout": {
+    "tabular_15pct_holdout": {
+      "rows": 1416,
+      "dev_rows": 8496,
+      "dev_mean_pawpularity": 38.0315,
+      "blind_mean_pawpularity": 38.084,
+      "null_dev_mean_rmse": 20.4589,
+      "onnx_rmse": 20.4386,
+      "onnx_mae": 15.3311,
+      "onnx_r2": 0.00198,
+      "onnx_spearman_rho": 0.02181,
+      "onnx_spearman_p_value": 0.4123,
+      "dev_cv_reference": {
+        "rmse": 20.6129,
+        "mae": 15.4329,
+        "r2": 0.0,
+        "spearman_rho": 0.01591
+      }
+    },
+    "vision_int8_mobilenetv2_100": {
+      "backbone": "mobilenetv2_100",
+      "license": "Apache-2.0 (timm / MobileNetV2-100)",
+      "onnx_sha256": "b37b65e0045902a121020cb4ffe795ba046243345bcc02c7707358861d7da75b",
+      "size_bytes": 2946782,
+      "size_mb": 2.8103,
+      "dev_5fold_oof_rmse": 18.8925,
+      "dev_5fold_oof_mae": 13.9207,
+      "dev_5fold_oof_r2": 0.16,
+      "dev_5fold_oof_spearman": 0.3387,
+      "int8_vs_fp32_rmse_degradation": 0.04454,
+      "kaggle_1thread_p50_ms": 9.919,
+      "local_1thread_p50_ms": 4.085,
+      "local_contract_smoke_output": 36.5023,
+      "pixel_blind_holdout_status": "Auto-runs inside Section 6 of notebooks/pawbridge_my_reproducible_pipeline.ipynb whenever Kaggle's raw /kaggle/input/.../petfinder-pawpularity-score/train/*.jpg folder is mounted (raw .jpg archive is not downloaded locally)."
+    }
+  },
+  "model_d_anti_abuse_unseen_2500": {
+    "unseen_holdout_seed9999": {
+      "benchmark_seed": 9999,
+      "total_events": 2500,
+      "organic_events": 2000,
+      "organic_standard_events": 1700,
+      "organic_hard_negative_events": 300,
+      "malicious_events": 500,
+      "attack_classes": 5,
+      "ml_only_onnx_roc_auc": 0.99702,
+      "hybrid_roc_auc": 0.99394,
+      "hybrid_pr_auc": 0.96219,
+      "at_step_up_040": {
+        "precision": 0.9124,
+        "recall": 0.958,
+        "f1": 0.9346,
+        "organic_step_up_fpr": 0.023,
+        "organic_step_up_fpr_pct": 2.3,
+        "standard_organic_step_up_fpr_pct": 0.06,
+        "hard_negative_organic_step_up_fpr_pct": 15.0
+      },
+      "at_quarantine_hard_block_078": {
+        "precision": 0.97,
+        "recall": 0.84,
+        "f1": 0.9003,
+        "organic_hard_block_fpr": 0.0065,
+        "organic_hard_block_fpr_pct": 0.65,
+        "standard_organic_hard_block_fpr_pct": 0.06,
+        "hard_negative_organic_hard_block_fpr_pct": 4.0
+      },
+      "fraud_leakage": {
+        "total_malicious_match_exposure_myr": 14768.0,
+        "unflagged_fraud_leakage_pct": 2.23,
+        "effective_fraud_leakage_after_challenge_pct": 4.35
+      },
+      "per_class_breakdown": {
+        "duplicate_replay": {
+          "count": 100,
+          "layer1_hard_rule_hit_rate": 0.62,
+          "flagged_rate_ge_040": 1.0,
+          "quarantined_rate_ge_078": 0.87,
+          "mean_risk_score": 0.9229
+        },
+        "match_laundering": {
+          "count": 100,
+          "layer1_hard_rule_hit_rate": 0.67,
+          "flagged_rate_ge_040": 1.0,
+          "quarantined_rate_ge_078": 0.99,
+          "mean_risk_score": 0.9686
+        },
+        "organic_hard_negative": {
+          "count": 300,
+          "layer1_hard_rule_hit_rate": 0.03,
+          "flagged_rate_ge_040": 0.15,
+          "quarantined_rate_ge_078": 0.04,
+          "mean_risk_score": 0.174
+        },
+        "organic_standard": {
+          "count": 1700,
+          "layer1_hard_rule_hit_rate": 0.0006,
+          "flagged_rate_ge_040": 0.0006,
+          "quarantined_rate_ge_078": 0.0006,
+          "mean_risk_score": 0.0058
+        },
+        "stealth_bot": {
+          "count": 100,
+          "layer1_hard_rule_hit_rate": 0.0,
+          "flagged_rate_ge_040": 0.79,
+          "quarantined_rate_ge_078": 0.38,
+          "mean_risk_score": 0.6471
+        },
+        "sybil_ring": {
+          "count": 100,
+          "layer1_hard_rule_hit_rate": 0.8,
+          "flagged_rate_ge_040": 1.0,
+          "quarantined_rate_ge_078": 0.97,
+          "mean_risk_score": 0.9723
+        },
+        "velocity_farm": {
+          "count": 100,
+          "layer1_hard_rule_hit_rate": 0.8,
+          "flagged_rate_ge_040": 1.0,
+          "quarantined_rate_ge_078": 0.99,
+          "mean_risk_score": 0.9763
+        }
+      }
+    },
+    "dev_cv_seed2026_reference": {
+      "hybrid_roc_auc": 0.99526,
+      "hybrid_pr_auc": 0.97605,
+      "f1_at_040": 0.9326,
+      "organic_step_up_fpr_pct": 2.3,
+      "organic_hard_block_fpr_pct": 0.55,
+      "effective_fraud_leakage_pct": 4.7
+    }
+  }
+}

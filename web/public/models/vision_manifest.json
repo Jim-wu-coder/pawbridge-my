@@ -1,0 +1,41 @@
+{
+  "schema_version": "phase3-pure-vision-v2",
+  "enabled": true,
+  "onnx_file": "model_c_vision_int8.onnx",
+  "size_bytes": 2946782,
+  "backbone": "mobilenetv2_100",
+  "input_spec": {
+    "name": "image",
+    "shape": [
+      1,
+      3,
+      224,
+      224
+    ],
+    "dtype": "float32",
+    "norm": "ImageNet RGB",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "output_spec": {
+    "name": "pawpularity_score",
+    "range": [
+      1,
+      100
+    ]
+  },
+  "blend_weights": {
+    "vision_onnx": 1,
+    "canvas_signals": 0,
+    "metadata_onnx": 0
+  },
+  "ablation_note": "1,416 locked Blind Holdout JPEGs: pure Vision ONNX (RMSE 18.28, R2 0.202, Spearman 0.387) beat 90/10 blend (18.30) and 72/18/10 blend (19.77). HTML5 Canvas + 12-cue Ridge decoupled for instant coaching tips & offline fallback."
+}

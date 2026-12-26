@@ -1,0 +1,48 @@
+{
+  "status": "evaluated_on_1416_blind_holdout_jpegs",
+  "blind_holdout_unboxed": true,
+  "n_images": 1416,
+  "locked_blind_ids_sha256": "40b7b57936f0fe38f18fd14724d2dfda4c1cdf047eef4b396432d06f84ae7e74",
+  "model_c_vision_int8_sha256": "b37b65e0045902a121020cb4ffe795ba046243345bcc02c7707358861d7da75b",
+  "model_c_vision_int8_size_bytes": 2946782,
+  "latency_1thread_ms": {
+    "avg_ms": 14.062,
+    "p50_ms": 13.97,
+    "p95_ms": 14.528
+  },
+  "null_dev_mean_rmse": 20.4589,
+  "metadata_only": {
+    "rmse": 20.4386,
+    "mae": 15.3311,
+    "r2": 0.00198,
+    "spearman": 0.02181,
+    "spearman_p_value": 0.4123
+  },
+  "pure_vision": {
+    "rmse": 18.2789,
+    "mae": 13.581,
+    "r2": 0.20175,
+    "spearman": 0.38677,
+    "spearman_p_value": 9.661e-52
+  },
+  "blend_90_10": {
+    "rmse": 18.2989,
+    "mae": 13.5857,
+    "r2": 0.2,
+    "spearman": 0.38725,
+    "spearman_p_value": 7.088e-52
+  },
+  "blend_72_18_10": {
+    "rmse": 19.7653,
+    "mae": 16.0138,
+    "r2": 0.06665,
+    "spearman": 0.3834,
+    "spearman_p_value": 8.404e-51
+  },
+  "canvas_optical_diagnostics": {
+    "mean_score": 78.49,
+    "std_score": 6.44,
+    "spearman_vs_pawpularity": -0.01241
+  },
+  "best_variant_by_rmse": "pure_vision"
+}
