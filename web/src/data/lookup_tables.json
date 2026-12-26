@@ -1,0 +1,2259 @@
+{
+  "schema_version": "phase1a-v1",
+  "generated_utc": "2026-12-25T09:18:39.856855+00:00",
+  "breeds": [
+    {
+      "id": 1,
+      "type": 1,
+      "name": "Affenpinscher"
+    },
+    {
+      "id": 2,
+      "type": 1,
+      "name": "Afghan Hound"
+    },
+    {
+      "id": 3,
+      "type": 1,
+      "name": "Airedale Terrier"
+    },
+    {
+      "id": 4,
+      "type": 1,
+      "name": "Akbash"
+    },
+    {
+      "id": 5,
+      "type": 1,
+      "name": "Akita"
+    },
+    {
+      "id": 6,
+      "type": 1,
+      "name": "Alaskan Malamute"
+    },
+    {
+      "id": 7,
+      "type": 1,
+      "name": "American Bulldog"
+    },
+    {
+      "id": 8,
+      "type": 1,
+      "name": "American Eskimo Dog"
+    },
+    {
+      "id": 9,
+      "type": 1,
+      "name": "American Hairless Terrier"
+    },
+    {
+      "id": 10,
+      "type": 1,
+      "name": "American Staffordshire Terrier"
+    },
+    {
+      "id": 11,
+      "type": 1,
+      "name": "American Water Spaniel"
+    },
+    {
+      "id": 12,
+      "type": 1,
+      "name": "Anatolian Shepherd"
+    },
+    {
+      "id": 13,
+      "type": 1,
+      "name": "Appenzell Mountain Dog"
+    },
+    {
+      "id": 14,
+      "type": 1,
+      "name": "Australian Cattle Dog/Blue Heeler"
+    },
+    {
+      "id": 15,
+      "type": 1,
+      "name": "Australian Kelpie"
+    },
+    {
+      "id": 16,
+      "type": 1,
+      "name": "Australian Shepherd"
+    },
+    {
+      "id": 17,
+      "type": 1,
+      "name": "Australian Terrier"
+    },
+    {
+      "id": 18,
+      "type": 1,
+      "name": "Basenji"
+    },
+    {
+      "id": 19,
+      "type": 1,
+      "name": "Basset Hound"
+    },
+    {
+      "id": 20,
+      "type": 1,
+      "name": "Beagle"
+    },
+    {
+      "id": 21,
+      "type": 1,
+      "name": "Bearded Collie"
+    },
+    {
+      "id": 22,
+      "type": 1,
+      "name": "Beauceron"
+    },
+    {
+      "id": 23,
+      "type": 1,
+      "name": "Bedlington Terrier"
+    },
+    {
+      "id": 24,
+      "type": 1,
+      "name": "Belgian Shepherd Dog Sheepdog"
+    },
+    {
+      "id": 25,
+      "type": 1,
+      "name": "Belgian Shepherd Laekenois"
+    },
+    {
+      "id": 26,
+      "type": 1,
+      "name": "Belgian Shepherd Malinois"
+    },
+    {
+      "id": 27,
+      "type": 1,
+      "name": "Belgian Shepherd Tervuren"
+    },
+    {
+      "id": 28,
+      "type": 1,
+      "name": "Bernese Mountain Dog"
+    },
+    {
+      "id": 29,
+      "type": 1,
+      "name": "Bichon Frise"
+    },
+    {
+      "id": 30,
+      "type": 1,
+      "name": "Black and Tan Coonhound"
+    },
+    {
+      "id": 31,
+      "type": 1,
+      "name": "Black Labrador Retriever"
+    },
+    {
+      "id": 32,
+      "type": 1,
+      "name": "Black Mouth Cur"
+    },
+    {
+      "id": 33,
+      "type": 1,
+      "name": "Black Russian Terrier"
+    },
+    {
+      "id": 34,
+      "type": 1,
+      "name": "Bloodhound"
+    },
+    {
+      "id": 35,
+      "type": 1,
+      "name": "Blue Lacy"
+    },
+    {
+      "id": 36,
+      "type": 1,
+      "name": "Bluetick Coonhound"
+    },
+    {
+      "id": 37,
+      "type": 1,
+      "name": "Boerboel"
+    },
+    {
+      "id": 38,
+      "type": 1,
+      "name": "Bolognese"
+    },
+    {
+      "id": 39,
+      "type": 1,
+      "name": "Border Collie"
+    },
+    {
+      "id": 40,
+      "type": 1,
+      "name": "Border Terrier"
+    },
+    {
+      "id": 41,
+      "type": 1,
+      "name": "Borzoi"
+    },
+    {
+      "id": 42,
+      "type": 1,
+      "name": "Boston Terrier"
+    },
+    {
+      "id": 43,
+      "type": 1,
+      "name": "Bouvier des Flanders"
+    },
+    {
+      "id": 44,
+      "type": 1,
+      "name": "Boxer"
+    },
+    {
+      "id": 45,
+      "type": 1,
+      "name": "Boykin Spaniel"
+    },
+    {
+      "id": 46,
+      "type": 1,
+      "name": "Briard"
+    },
+    {
+      "id": 47,
+      "type": 1,
+      "name": "Brittany Spaniel"
+    },
+    {
+      "id": 48,
+      "type": 1,
+      "name": "Brussels Griffon"
+    },
+    {
+      "id": 49,
+      "type": 1,
+      "name": "Bull Terrier"
+    },
+    {
+      "id": 50,
+      "type": 1,
+      "name": "Bullmastiff"
+    },
+    {
+      "id": 51,
+      "type": 1,
+      "name": "Cairn Terrier"
+    },
+    {
+      "id": 52,
+      "type": 1,
+      "name": "Canaan Dog"
+    },
+    {
+      "id": 53,
+      "type": 1,
+      "name": "Cane Corso Mastiff"
+    },
+    {
+      "id": 54,
+      "type": 1,
+      "name": "Carolina Dog"
+    },
+    {
+      "id": 55,
+      "type": 1,
+      "name": "Catahoula Leopard Dog"
+    },
+    {
+      "id": 56,
+      "type": 1,
+      "name": "Cattle Dog"
+    },
+    {
+      "id": 57,
+      "type": 1,
+      "name": "Caucasian Sheepdog (Caucasian Ovtcharka)"
+    },
+    {
+      "id": 58,
+      "type": 1,
+      "name": "Cavalier King Charles Spaniel"
+    },
+    {
+      "id": 59,
+      "type": 1,
+      "name": "Chesapeake Bay Retriever"
+    },
+    {
+      "id": 60,
+      "type": 1,
+      "name": "Chihuahua"
+    },
+    {
+      "id": 61,
+      "type": 1,
+      "name": "Chinese Crested Dog"
+    },
+    {
+      "id": 62,
+      "type": 1,
+      "name": "Chinese Foo Dog"
+    },
+    {
+      "id": 63,
+      "type": 1,
+      "name": "Chinook"
+    },
+    {
+      "id": 64,
+      "type": 1,
+      "name": "Chocolate Labrador Retriever"
+    },
+    {
+      "id": 65,
+      "type": 1,
+      "name": "Chow Chow"
+    },
+    {
+      "id": 66,
+      "type": 1,
+      "name": "Cirneco dell'Etna"
+    },
+    {
+      "id": 67,
+      "type": 1,
+      "name": "Clumber Spaniel"
+    },
+    {
+      "id": 68,
+      "type": 1,
+      "name": "Cockapoo"
+    },
+    {
+      "id": 69,
+      "type": 1,
+      "name": "Cocker Spaniel"
+    },
+    {
+      "id": 70,
+      "type": 1,
+      "name": "Collie"
+    },
+    {
+      "id": 71,
+      "type": 1,
+      "name": "Coonhound"
+    },
+    {
+      "id": 72,
+      "type": 1,
+      "name": "Corgi"
+    },
+    {
+      "id": 73,
+      "type": 1,
+      "name": "Coton de Tulear"
+    },
+    {
+      "id": 74,
+      "type": 1,
+      "name": "Curly-Coated Retriever"
+    },
+    {
+      "id": 75,
+      "type": 1,
+      "name": "Dachshund"
+    },
+    {
+      "id": 76,
+      "type": 1,
+      "name": "Dalmatian"
+    },
+    {
+      "id": 77,
+      "type": 1,
+      "name": "Dandi Dinmont Terrier"
+    },
+    {
+      "id": 78,
+      "type": 1,
+      "name": "Doberman Pinscher"
+    },
+    {
+      "id": 79,
+      "type": 1,
+      "name": "Dogo Argentino"
+    },
+    {
+      "id": 80,
+      "type": 1,
+      "name": "Dogue de Bordeaux"
+    },
+    {
+      "id": 81,
+      "type": 1,
+      "name": "Dutch Shepherd"
+    },
+    {
+      "id": 82,
+      "type": 1,
+      "name": "English Bulldog"
+    },
+    {
+      "id": 83,
+      "type": 1,
+      "name": "English Cocker Spaniel"
+    },
+    {
+      "id": 84,
+      "type": 1,
+      "name": "English Coonhound"
+    },
+    {
+      "id": 85,
+      "type": 1,
+      "name": "English Pointer"
+    },
+    {
+      "id": 86,
+      "type": 1,
+      "name": "English Setter"
+    },
+    {
+      "id": 87,
+      "type": 1,
+      "name": "English Shepherd"
+    },
+    {
+      "id": 88,
+      "type": 1,
+      "name": "English Springer Spaniel"
+    },
+    {
+      "id": 89,
+      "type": 1,
+      "name": "English Toy Spaniel"
+    },
+    {
+      "id": 90,
+      "type": 1,
+      "name": "Entlebucher"
+    },
+    {
+      "id": 91,
+      "type": 1,
+      "name": "Eskimo Dog"
+    },
+    {
+      "id": 92,
+      "type": 1,
+      "name": "Feist"
+    },
+    {
+      "id": 93,
+      "type": 1,
+      "name": "Field Spaniel"
+    },
+    {
+      "id": 94,
+      "type": 1,
+      "name": "Fila Brasileiro"
+    },
+    {
+      "id": 95,
+      "type": 1,
+      "name": "Finnish Lapphund"
+    },
+    {
+      "id": 96,
+      "type": 1,
+      "name": "Finnish Spitz"
+    },
+    {
+      "id": 97,
+      "type": 1,
+      "name": "Flat-coated Retriever"
+    },
+    {
+      "id": 98,
+      "type": 1,
+      "name": "Fox Terrier"
+    },
+    {
+      "id": 99,
+      "type": 1,
+      "name": "Foxhound"
+    },
+    {
+      "id": 100,
+      "type": 1,
+      "name": "French Bulldog"
+    },
+    {
+      "id": 101,
+      "type": 1,
+      "name": "Galgo Spanish Greyhound"
+    },
+    {
+      "id": 102,
+      "type": 1,
+      "name": "German Pinscher"
+    },
+    {
+      "id": 103,
+      "type": 1,
+      "name": "German Shepherd Dog"
+    },
+    {
+      "id": 104,
+      "type": 1,
+      "name": "German Shorthaired Pointer"
+    },
+    {
+      "id": 105,
+      "type": 1,
+      "name": "German Spitz"
+    },
+    {
+      "id": 106,
+      "type": 1,
+      "name": "German Wirehaired Pointer"
+    },
+    {
+      "id": 107,
+      "type": 1,
+      "name": "Giant Schnauzer"
+    },
+    {
+      "id": 108,
+      "type": 1,
+      "name": "Glen of Imaal Terrier"
+    },
+    {
+      "id": 109,
+      "type": 1,
+      "name": "Golden Retriever"
+    },
+    {
+      "id": 110,
+      "type": 1,
+      "name": "Gordon Setter"
+    },
+    {
+      "id": 111,
+      "type": 1,
+      "name": "Great Dane"
+    },
+    {
+      "id": 112,
+      "type": 1,
+      "name": "Great Pyrenees"
+    },
+    {
+      "id": 113,
+      "type": 1,
+      "name": "Greater Swiss Mountain Dog"
+    },
+    {
+      "id": 114,
+      "type": 1,
+      "name": "Greyhound"
+    },
+    {
+      "id": 115,
+      "type": 1,
+      "name": "Harrier"
+    },
+    {
+      "id": 116,
+      "type": 1,
+      "name": "Havanese"
+    },
+    {
+      "id": 117,
+      "type": 1,
+      "name": "Hound"
+    },
+    {
+      "id": 118,
+      "type": 1,
+      "name": "Hovawart"
+    },
+    {
+      "id": 119,
+      "type": 1,
+      "name": "Husky"
+    },
+    {
+      "id": 120,
+      "type": 1,
+      "name": "Ibizan Hound"
+    },
+    {
+      "id": 121,
+      "type": 1,
+      "name": "Illyrian Sheepdog"
+    },
+    {
+      "id": 122,
+      "type": 1,
+      "name": "Irish Setter"
+    },
+    {
+      "id": 123,
+      "type": 1,
+      "name": "Irish Terrier"
+    },
+    {
+      "id": 124,
+      "type": 1,
+      "name": "Irish Water Spaniel"
+    },
+    {
+      "id": 125,
+      "type": 1,
+      "name": "Irish Wolfhound"
+    },
+    {
+      "id": 126,
+      "type": 1,
+      "name": "Italian Greyhound"
+    },
+    {
+      "id": 127,
+      "type": 1,
+      "name": "Italian Spinone"
+    },
+    {
+      "id": 128,
+      "type": 1,
+      "name": "Jack Russell Terrier"
+    },
+    {
+      "id": 129,
+      "type": 1,
+      "name": "Jack Russell Terrier (Parson Russell Terrier)"
+    },
+    {
+      "id": 130,
+      "type": 1,
+      "name": "Japanese Chin"
+    },
+    {
+      "id": 131,
+      "type": 1,
+      "name": "Jindo"
+    },
+    {
+      "id": 132,
+      "type": 1,
+      "name": "Kai Dog"
+    },
+    {
+      "id": 133,
+      "type": 1,
+      "name": "Karelian Bear Dog"
+    },
+    {
+      "id": 134,
+      "type": 1,
+      "name": "Keeshond"
+    },
+    {
+      "id": 135,
+      "type": 1,
+      "name": "Kerry Blue Terrier"
+    },
+    {
+      "id": 136,
+      "type": 1,
+      "name": "Kishu"
+    },
+    {
+      "id": 137,
+      "type": 1,
+      "name": "Klee Kai"
+    },
+    {
+      "id": 138,
+      "type": 1,
+      "name": "Komondor"
+    },
+    {
+      "id": 139,
+      "type": 1,
+      "name": "Kuvasz"
+    },
+    {
+      "id": 140,
+      "type": 1,
+      "name": "Kyi Leo"
+    },
+    {
+      "id": 141,
+      "type": 1,
+      "name": "Labrador Retriever"
+    },
+    {
+      "id": 142,
+      "type": 1,
+      "name": "Lakeland Terrier"
+    },
+    {
+      "id": 143,
+      "type": 1,
+      "name": "Lancashire Heeler"
+    },
+    {
+      "id": 144,
+      "type": 1,
+      "name": "Leonberger"
+    },
+    {
+      "id": 145,
+      "type": 1,
+      "name": "Lhasa Apso"
+    },
+    {
+      "id": 146,
+      "type": 1,
+      "name": "Lowchen"
+    },
+    {
+      "id": 147,
+      "type": 1,
+      "name": "Maltese"
+    },
+    {
+      "id": 148,
+      "type": 1,
+      "name": "Manchester Terrier"
+    },
+    {
+      "id": 149,
+      "type": 1,
+      "name": "Maremma Sheepdog"
+    },
+    {
+      "id": 150,
+      "type": 1,
+      "name": "Mastiff"
+    },
+    {
+      "id": 151,
+      "type": 1,
+      "name": "McNab"
+    },
+    {
+      "id": 152,
+      "type": 1,
+      "name": "Miniature Pinscher"
+    },
+    {
+      "id": 153,
+      "type": 1,
+      "name": "Mountain Cur"
+    },
+    {
+      "id": 154,
+      "type": 1,
+      "name": "Mountain Dog"
+    },
+    {
+      "id": 155,
+      "type": 1,
+      "name": "Munsterlander"
+    },
+    {
+      "id": 156,
+      "type": 1,
+      "name": "Neapolitan Mastiff"
+    },
+    {
+      "id": 157,
+      "type": 1,
+      "name": "New Guinea Singing Dog"
+    },
+    {
+      "id": 158,
+      "type": 1,
+      "name": "Newfoundland Dog"
+    },
+    {
+      "id": 159,
+      "type": 1,
+      "name": "Norfolk Terrier"
+    },
+    {
+      "id": 160,
+      "type": 1,
+      "name": "Norwegian Buhund"
+    },
+    {
+      "id": 161,
+      "type": 1,
+      "name": "Norwegian Elkhound"
+    },
+    {
+      "id": 162,
+      "type": 1,
+      "name": "Norwegian Lundehund"
+    },
+    {
+      "id": 163,
+      "type": 1,
+      "name": "Norwich Terrier"
+    },
+    {
+      "id": 164,
+      "type": 1,
+      "name": "Nova Scotia Duck-Tolling Retriever"
+    },
+    {
+      "id": 165,
+      "type": 1,
+      "name": "Old English Sheepdog"
+    },
+    {
+      "id": 166,
+      "type": 1,
+      "name": "Otterhound"
+    },
+    {
+      "id": 167,
+      "type": 1,
+      "name": "Papillon"
+    },
+    {
+      "id": 168,
+      "type": 1,
+      "name": "Patterdale Terrier (Fell Terrier)"
+    },
+    {
+      "id": 169,
+      "type": 1,
+      "name": "Pekingese"
+    },
+    {
+      "id": 170,
+      "type": 1,
+      "name": "Peruvian Inca Orchid"
+    },
+    {
+      "id": 171,
+      "type": 1,
+      "name": "Petit Basset Griffon Vendeen"
+    },
+    {
+      "id": 172,
+      "type": 1,
+      "name": "Pharaoh Hound"
+    },
+    {
+      "id": 173,
+      "type": 1,
+      "name": "Pit Bull Terrier"
+    },
+    {
+      "id": 174,
+      "type": 1,
+      "name": "Plott Hound"
+    },
+    {
+      "id": 175,
+      "type": 1,
+      "name": "Podengo Portugueso"
+    },
+    {
+      "id": 176,
+      "type": 1,
+      "name": "Pointer"
+    },
+    {
+      "id": 177,
+      "type": 1,
+      "name": "Polish Lowland Sheepdog"
+    },
+    {
+      "id": 178,
+      "type": 1,
+      "name": "Pomeranian"
+    },
+    {
+      "id": 179,
+      "type": 1,
+      "name": "Poodle"
+    },
+    {
+      "id": 180,
+      "type": 1,
+      "name": "Portuguese Water Dog"
+    },
+    {
+      "id": 181,
+      "type": 1,
+      "name": "Presa Canario"
+    },
+    {
+      "id": 182,
+      "type": 1,
+      "name": "Pug"
+    },
+    {
+      "id": 183,
+      "type": 1,
+      "name": "Puli"
+    },
+    {
+      "id": 184,
+      "type": 1,
+      "name": "Pumi"
+    },
+    {
+      "id": 185,
+      "type": 1,
+      "name": "Rat Terrier"
+    },
+    {
+      "id": 186,
+      "type": 1,
+      "name": "Redbone Coonhound"
+    },
+    {
+      "id": 187,
+      "type": 1,
+      "name": "Retriever"
+    },
+    {
+      "id": 188,
+      "type": 1,
+      "name": "Rhodesian Ridgeback"
+    },
+    {
+      "id": 189,
+      "type": 1,
+      "name": "Rottweiler"
+    },
+    {
+      "id": 190,
+      "type": 1,
+      "name": "Saint Bernard"
+    },
+    {
+      "id": 191,
+      "type": 1,
+      "name": "Saluki"
+    },
+    {
+      "id": 192,
+      "type": 1,
+      "name": "Samoyed"
+    },
+    {
+      "id": 193,
+      "type": 1,
+      "name": "Sarplaninac"
+    },
+    {
+      "id": 194,
+      "type": 1,
+      "name": "Schipperke"
+    },
+    {
+      "id": 195,
+      "type": 1,
+      "name": "Schnauzer"
+    },
+    {
+      "id": 196,
+      "type": 1,
+      "name": "Scottish Deerhound"
+    },
+    {
+      "id": 197,
+      "type": 1,
+      "name": "Scottish Terrier Scottie"
+    },
+    {
+      "id": 198,
+      "type": 1,
+      "name": "Sealyham Terrier"
+    },
+    {
+      "id": 199,
+      "type": 1,
+      "name": "Setter"
+    },
+    {
+      "id": 200,
+      "type": 1,
+      "name": "Shar Pei"
+    },
+    {
+      "id": 201,
+      "type": 1,
+      "name": "Sheep Dog"
+    },
+    {
+      "id": 202,
+      "type": 1,
+      "name": "Shepherd"
+    },
+    {
+      "id": 203,
+      "type": 1,
+      "name": "Shetland Sheepdog Sheltie"
+    },
+    {
+      "id": 204,
+      "type": 1,
+      "name": "Shiba Inu"
+    },
+    {
+      "id": 205,
+      "type": 1,
+      "name": "Shih Tzu"
+    },
+    {
+      "id": 206,
+      "type": 1,
+      "name": "Siberian Husky"
+    },
+    {
+      "id": 207,
+      "type": 1,
+      "name": "Silky Terrier"
+    },
+    {
+      "id": 208,
+      "type": 1,
+      "name": "Skye Terrier"
+    },
+    {
+      "id": 209,
+      "type": 1,
+      "name": "Sloughi"
+    },
+    {
+      "id": 210,
+      "type": 1,
+      "name": "Smooth Fox Terrier"
+    },
+    {
+      "id": 211,
+      "type": 1,
+      "name": "South Russian Ovtcharka"
+    },
+    {
+      "id": 212,
+      "type": 1,
+      "name": "Spaniel"
+    },
+    {
+      "id": 213,
+      "type": 1,
+      "name": "Spitz"
+    },
+    {
+      "id": 214,
+      "type": 1,
+      "name": "Staffordshire Bull Terrier"
+    },
+    {
+      "id": 215,
+      "type": 1,
+      "name": "Standard Poodle"
+    },
+    {
+      "id": 216,
+      "type": 1,
+      "name": "Sussex Spaniel"
+    },
+    {
+      "id": 217,
+      "type": 1,
+      "name": "Swedish Vallhund"
+    },
+    {
+      "id": 218,
+      "type": 1,
+      "name": "Terrier"
+    },
+    {
+      "id": 219,
+      "type": 1,
+      "name": "Thai Ridgeback"
+    },
+    {
+      "id": 220,
+      "type": 1,
+      "name": "Tibetan Mastiff"
+    },
+    {
+      "id": 221,
+      "type": 1,
+      "name": "Tibetan Spaniel"
+    },
+    {
+      "id": 222,
+      "type": 1,
+      "name": "Tibetan Terrier"
+    },
+    {
+      "id": 223,
+      "type": 1,
+      "name": "Tosa Inu"
+    },
+    {
+      "id": 224,
+      "type": 1,
+      "name": "Toy Fox Terrier"
+    },
+    {
+      "id": 225,
+      "type": 1,
+      "name": "Treeing Walker Coonhound"
+    },
+    {
+      "id": 226,
+      "type": 1,
+      "name": "Vizsla"
+    },
+    {
+      "id": 227,
+      "type": 1,
+      "name": "Weimaraner"
+    },
+    {
+      "id": 228,
+      "type": 1,
+      "name": "Welsh Corgi"
+    },
+    {
+      "id": 229,
+      "type": 1,
+      "name": "Welsh Springer Spaniel"
+    },
+    {
+      "id": 230,
+      "type": 1,
+      "name": "Welsh Terrier"
+    },
+    {
+      "id": 231,
+      "type": 1,
+      "name": "West Highland White Terrier Westie"
+    },
+    {
+      "id": 232,
+      "type": 1,
+      "name": "Wheaten Terrier"
+    },
+    {
+      "id": 233,
+      "type": 1,
+      "name": "Whippet"
+    },
+    {
+      "id": 234,
+      "type": 1,
+      "name": "White German Shepherd"
+    },
+    {
+      "id": 235,
+      "type": 1,
+      "name": "Wire Fox Terrier"
+    },
+    {
+      "id": 236,
+      "type": 1,
+      "name": "Wire-haired Pointing Griffon"
+    },
+    {
+      "id": 237,
+      "type": 1,
+      "name": "Wirehaired Terrier"
+    },
+    {
+      "id": 238,
+      "type": 1,
+      "name": "Xoloitzcuintle/Mexican Hairless"
+    },
+    {
+      "id": 239,
+      "type": 1,
+      "name": "Yellow Labrador Retriever"
+    },
+    {
+      "id": 240,
+      "type": 1,
+      "name": "Yorkshire Terrier Yorkie"
+    },
+    {
+      "id": 307,
+      "type": 1,
+      "name": "Mixed Breed"
+    },
+    {
+      "id": 241,
+      "type": 2,
+      "name": "Abyssinian"
+    },
+    {
+      "id": 242,
+      "type": 2,
+      "name": "American Curl"
+    },
+    {
+      "id": 243,
+      "type": 2,
+      "name": "American Shorthair"
+    },
+    {
+      "id": 244,
+      "type": 2,
+      "name": "American Wirehair"
+    },
+    {
+      "id": 245,
+      "type": 2,
+      "name": "Applehead Siamese"
+    },
+    {
+      "id": 246,
+      "type": 2,
+      "name": "Balinese"
+    },
+    {
+      "id": 247,
+      "type": 2,
+      "name": "Bengal"
+    },
+    {
+      "id": 248,
+      "type": 2,
+      "name": "Birman"
+    },
+    {
+      "id": 249,
+      "type": 2,
+      "name": "Bobtail"
+    },
+    {
+      "id": 250,
+      "type": 2,
+      "name": "Bombay"
+    },
+    {
+      "id": 251,
+      "type": 2,
+      "name": "British Shorthair"
+    },
+    {
+      "id": 252,
+      "type": 2,
+      "name": "Burmese"
+    },
+    {
+      "id": 253,
+      "type": 2,
+      "name": "Burmilla"
+    },
+    {
+      "id": 254,
+      "type": 2,
+      "name": "Calico"
+    },
+    {
+      "id": 255,
+      "type": 2,
+      "name": "Canadian Hairless"
+    },
+    {
+      "id": 256,
+      "type": 2,
+      "name": "Chartreux"
+    },
+    {
+      "id": 257,
+      "type": 2,
+      "name": "Chausie"
+    },
+    {
+      "id": 258,
+      "type": 2,
+      "name": "Chinchilla"
+    },
+    {
+      "id": 259,
+      "type": 2,
+      "name": "Cornish Rex"
+    },
+    {
+      "id": 260,
+      "type": 2,
+      "name": "Cymric"
+    },
+    {
+      "id": 261,
+      "type": 2,
+      "name": "Devon Rex"
+    },
+    {
+      "id": 262,
+      "type": 2,
+      "name": "Dilute Calico"
+    },
+    {
+      "id": 263,
+      "type": 2,
+      "name": "Dilute Tortoiseshell"
+    },
+    {
+      "id": 264,
+      "type": 2,
+      "name": "Domestic Long Hair"
+    },
+    {
+      "id": 265,
+      "type": 2,
+      "name": "Domestic Medium Hair"
+    },
+    {
+      "id": 266,
+      "type": 2,
+      "name": "Domestic Short Hair"
+    },
+    {
+      "id": 267,
+      "type": 2,
+      "name": "Egyptian Mau"
+    },
+    {
+      "id": 268,
+      "type": 2,
+      "name": "Exotic Shorthair"
+    },
+    {
+      "id": 269,
+      "type": 2,
+      "name": "Extra-Toes Cat (Hemingway Polydactyl)"
+    },
+    {
+      "id": 270,
+      "type": 2,
+      "name": "Havana"
+    },
+    {
+      "id": 271,
+      "type": 2,
+      "name": "Himalayan"
+    },
+    {
+      "id": 272,
+      "type": 2,
+      "name": "Japanese Bobtail"
+    },
+    {
+      "id": 273,
+      "type": 2,
+      "name": "Javanese"
+    },
+    {
+      "id": 274,
+      "type": 2,
+      "name": "Korat"
+    },
+    {
+      "id": 275,
+      "type": 2,
+      "name": "LaPerm"
+    },
+    {
+      "id": 276,
+      "type": 2,
+      "name": "Maine Coon"
+    },
+    {
+      "id": 277,
+      "type": 2,
+      "name": "Manx"
+    },
+    {
+      "id": 278,
+      "type": 2,
+      "name": "Munchkin"
+    },
+    {
+      "id": 279,
+      "type": 2,
+      "name": "Nebelung"
+    },
+    {
+      "id": 280,
+      "type": 2,
+      "name": "Norwegian Forest Cat"
+    },
+    {
+      "id": 281,
+      "type": 2,
+      "name": "Ocicat"
+    },
+    {
+      "id": 282,
+      "type": 2,
+      "name": "Oriental Long Hair"
+    },
+    {
+      "id": 283,
+      "type": 2,
+      "name": "Oriental Short Hair"
+    },
+    {
+      "id": 284,
+      "type": 2,
+      "name": "Oriental Tabby"
+    },
+    {
+      "id": 285,
+      "type": 2,
+      "name": "Persian"
+    },
+    {
+      "id": 286,
+      "type": 2,
+      "name": "Pixie-Bob"
+    },
+    {
+      "id": 287,
+      "type": 2,
+      "name": "Ragamuffin"
+    },
+    {
+      "id": 288,
+      "type": 2,
+      "name": "Ragdoll"
+    },
+    {
+      "id": 289,
+      "type": 2,
+      "name": "Russian Blue"
+    },
+    {
+      "id": 290,
+      "type": 2,
+      "name": "Scottish Fold"
+    },
+    {
+      "id": 291,
+      "type": 2,
+      "name": "Selkirk Rex"
+    },
+    {
+      "id": 292,
+      "type": 2,
+      "name": "Siamese"
+    },
+    {
+      "id": 293,
+      "type": 2,
+      "name": "Siberian"
+    },
+    {
+      "id": 294,
+      "type": 2,
+      "name": "Silver"
+    },
+    {
+      "id": 295,
+      "type": 2,
+      "name": "Singapura"
+    },
+    {
+      "id": 296,
+      "type": 2,
+      "name": "Snowshoe"
+    },
+    {
+      "id": 297,
+      "type": 2,
+      "name": "Somali"
+    },
+    {
+      "id": 298,
+      "type": 2,
+      "name": "Sphynx (hairless cat)"
+    },
+    {
+      "id": 299,
+      "type": 2,
+      "name": "Tabby"
+    },
+    {
+      "id": 300,
+      "type": 2,
+      "name": "Tiger"
+    },
+    {
+      "id": 301,
+      "type": 2,
+      "name": "Tonkinese"
+    },
+    {
+      "id": 302,
+      "type": 2,
+      "name": "Torbie"
+    },
+    {
+      "id": 303,
+      "type": 2,
+      "name": "Tortoiseshell"
+    },
+    {
+      "id": 304,
+      "type": 2,
+      "name": "Turkish Angora"
+    },
+    {
+      "id": 305,
+      "type": 2,
+      "name": "Turkish Van"
+    },
+    {
+      "id": 306,
+      "type": 2,
+      "name": "Tuxedo"
+    }
+  ],
+  "breed_id_to_name": {
+    "1": "Affenpinscher",
+    "2": "Afghan Hound",
+    "3": "Airedale Terrier",
+    "4": "Akbash",
+    "5": "Akita",
+    "6": "Alaskan Malamute",
+    "7": "American Bulldog",
+    "8": "American Eskimo Dog",
+    "9": "American Hairless Terrier",
+    "10": "American Staffordshire Terrier",
+    "11": "American Water Spaniel",
+    "12": "Anatolian Shepherd",
+    "13": "Appenzell Mountain Dog",
+    "14": "Australian Cattle Dog/Blue Heeler",
+    "15": "Australian Kelpie",
+    "16": "Australian Shepherd",
+    "17": "Australian Terrier",
+    "18": "Basenji",
+    "19": "Basset Hound",
+    "20": "Beagle",
+    "21": "Bearded Collie",
+    "22": "Beauceron",
+    "23": "Bedlington Terrier",
+    "24": "Belgian Shepherd Dog Sheepdog",
+    "25": "Belgian Shepherd Laekenois",
+    "26": "Belgian Shepherd Malinois",
+    "27": "Belgian Shepherd Tervuren",
+    "28": "Bernese Mountain Dog",
+    "29": "Bichon Frise",
+    "30": "Black and Tan Coonhound",
+    "31": "Black Labrador Retriever",
+    "32": "Black Mouth Cur",
+    "33": "Black Russian Terrier",
+    "34": "Bloodhound",
+    "35": "Blue Lacy",
+    "36": "Bluetick Coonhound",
+    "37": "Boerboel",
+    "38": "Bolognese",
+    "39": "Border Collie",
+    "40": "Border Terrier",
+    "41": "Borzoi",
+    "42": "Boston Terrier",
+    "43": "Bouvier des Flanders",
+    "44": "Boxer",
+    "45": "Boykin Spaniel",
+    "46": "Briard",
+    "47": "Brittany Spaniel",
+    "48": "Brussels Griffon",
+    "49": "Bull Terrier",
+    "50": "Bullmastiff",
+    "51": "Cairn Terrier",
+    "52": "Canaan Dog",
+    "53": "Cane Corso Mastiff",
+    "54": "Carolina Dog",
+    "55": "Catahoula Leopard Dog",
+    "56": "Cattle Dog",
+    "57": "Caucasian Sheepdog (Caucasian Ovtcharka)",
+    "58": "Cavalier King Charles Spaniel",
+    "59": "Chesapeake Bay Retriever",
+    "60": "Chihuahua",
+    "61": "Chinese Crested Dog",
+    "62": "Chinese Foo Dog",
+    "63": "Chinook",
+    "64": "Chocolate Labrador Retriever",
+    "65": "Chow Chow",
+    "66": "Cirneco dell'Etna",
+    "67": "Clumber Spaniel",
+    "68": "Cockapoo",
+    "69": "Cocker Spaniel",
+    "70": "Collie",
+    "71": "Coonhound",
+    "72": "Corgi",
+    "73": "Coton de Tulear",
+    "74": "Curly-Coated Retriever",
+    "75": "Dachshund",
+    "76": "Dalmatian",
+    "77": "Dandi Dinmont Terrier",
+    "78": "Doberman Pinscher",
+    "79": "Dogo Argentino",
+    "80": "Dogue de Bordeaux",
+    "81": "Dutch Shepherd",
+    "82": "English Bulldog",
+    "83": "English Cocker Spaniel",
+    "84": "English Coonhound",
+    "85": "English Pointer",
+    "86": "English Setter",
+    "87": "English Shepherd",
+    "88": "English Springer Spaniel",
+    "89": "English Toy Spaniel",
+    "90": "Entlebucher",
+    "91": "Eskimo Dog",
+    "92": "Feist",
+    "93": "Field Spaniel",
+    "94": "Fila Brasileiro",
+    "95": "Finnish Lapphund",
+    "96": "Finnish Spitz",
+    "97": "Flat-coated Retriever",
+    "98": "Fox Terrier",
+    "99": "Foxhound",
+    "100": "French Bulldog",
+    "101": "Galgo Spanish Greyhound",
+    "102": "German Pinscher",
+    "103": "German Shepherd Dog",
+    "104": "German Shorthaired Pointer",
+    "105": "German Spitz",
+    "106": "German Wirehaired Pointer",
+    "107": "Giant Schnauzer",
+    "108": "Glen of Imaal Terrier",
+    "109": "Golden Retriever",
+    "110": "Gordon Setter",
+    "111": "Great Dane",
+    "112": "Great Pyrenees",
+    "113": "Greater Swiss Mountain Dog",
+    "114": "Greyhound",
+    "115": "Harrier",
+    "116": "Havanese",
+    "117": "Hound",
+    "118": "Hovawart",
+    "119": "Husky",
+    "120": "Ibizan Hound",
+    "121": "Illyrian Sheepdog",
+    "122": "Irish Setter",
+    "123": "Irish Terrier",
+    "124": "Irish Water Spaniel",
+    "125": "Irish Wolfhound",
+    "126": "Italian Greyhound",
+    "127": "Italian Spinone",
+    "128": "Jack Russell Terrier",
+    "129": "Jack Russell Terrier (Parson Russell Terrier)",
+    "130": "Japanese Chin",
+    "131": "Jindo",
+    "132": "Kai Dog",
+    "133": "Karelian Bear Dog",
+    "134": "Keeshond",
+    "135": "Kerry Blue Terrier",
+    "136": "Kishu",
+    "137": "Klee Kai",
+    "138": "Komondor",
+    "139": "Kuvasz",
+    "140": "Kyi Leo",
+    "141": "Labrador Retriever",
+    "142": "Lakeland Terrier",
+    "143": "Lancashire Heeler",
+    "144": "Leonberger",
+    "145": "Lhasa Apso",
+    "146": "Lowchen",
+    "147": "Maltese",
+    "148": "Manchester Terrier",
+    "149": "Maremma Sheepdog",
+    "150": "Mastiff",
+    "151": "McNab",
+    "152": "Miniature Pinscher",
+    "153": "Mountain Cur",
+    "154": "Mountain Dog",
+    "155": "Munsterlander",
+    "156": "Neapolitan Mastiff",
+    "157": "New Guinea Singing Dog",
+    "158": "Newfoundland Dog",
+    "159": "Norfolk Terrier",
+    "160": "Norwegian Buhund",
+    "161": "Norwegian Elkhound",
+    "162": "Norwegian Lundehund",
+    "163": "Norwich Terrier",
+    "164": "Nova Scotia Duck-Tolling Retriever",
+    "165": "Old English Sheepdog",
+    "166": "Otterhound",
+    "167": "Papillon",
+    "168": "Patterdale Terrier (Fell Terrier)",
+    "169": "Pekingese",
+    "170": "Peruvian Inca Orchid",
+    "171": "Petit Basset Griffon Vendeen",
+    "172": "Pharaoh Hound",
+    "173": "Pit Bull Terrier",
+    "174": "Plott Hound",
+    "175": "Podengo Portugueso",
+    "176": "Pointer",
+    "177": "Polish Lowland Sheepdog",
+    "178": "Pomeranian",
+    "179": "Poodle",
+    "180": "Portuguese Water Dog",
+    "181": "Presa Canario",
+    "182": "Pug",
+    "183": "Puli",
+    "184": "Pumi",
+    "185": "Rat Terrier",
+    "186": "Redbone Coonhound",
+    "187": "Retriever",
+    "188": "Rhodesian Ridgeback",
+    "189": "Rottweiler",
+    "190": "Saint Bernard",
+    "191": "Saluki",
+    "192": "Samoyed",
+    "193": "Sarplaninac",
+    "194": "Schipperke",
+    "195": "Schnauzer",
+    "196": "Scottish Deerhound",
+    "197": "Scottish Terrier Scottie",
+    "198": "Sealyham Terrier",
+    "199": "Setter",
+    "200": "Shar Pei",
+    "201": "Sheep Dog",
+    "202": "Shepherd",
+    "203": "Shetland Sheepdog Sheltie",
+    "204": "Shiba Inu",
+    "205": "Shih Tzu",
+    "206": "Siberian Husky",
+    "207": "Silky Terrier",
+    "208": "Skye Terrier",
+    "209": "Sloughi",
+    "210": "Smooth Fox Terrier",
+    "211": "South Russian Ovtcharka",
+    "212": "Spaniel",
+    "213": "Spitz",
+    "214": "Staffordshire Bull Terrier",
+    "215": "Standard Poodle",
+    "216": "Sussex Spaniel",
+    "217": "Swedish Vallhund",
+    "218": "Terrier",
+    "219": "Thai Ridgeback",
+    "220": "Tibetan Mastiff",
+    "221": "Tibetan Spaniel",
+    "222": "Tibetan Terrier",
+    "223": "Tosa Inu",
+    "224": "Toy Fox Terrier",
+    "225": "Treeing Walker Coonhound",
+    "226": "Vizsla",
+    "227": "Weimaraner",
+    "228": "Welsh Corgi",
+    "229": "Welsh Springer Spaniel",
+    "230": "Welsh Terrier",
+    "231": "West Highland White Terrier Westie",
+    "232": "Wheaten Terrier",
+    "233": "Whippet",
+    "234": "White German Shepherd",
+    "235": "Wire Fox Terrier",
+    "236": "Wire-haired Pointing Griffon",
+    "237": "Wirehaired Terrier",
+    "238": "Xoloitzcuintle/Mexican Hairless",
+    "239": "Yellow Labrador Retriever",
+    "240": "Yorkshire Terrier Yorkie",
+    "307": "Mixed Breed",
+    "241": "Abyssinian",
+    "242": "American Curl",
+    "243": "American Shorthair",
+    "244": "American Wirehair",
+    "245": "Applehead Siamese",
+    "246": "Balinese",
+    "247": "Bengal",
+    "248": "Birman",
+    "249": "Bobtail",
+    "250": "Bombay",
+    "251": "British Shorthair",
+    "252": "Burmese",
+    "253": "Burmilla",
+    "254": "Calico",
+    "255": "Canadian Hairless",
+    "256": "Chartreux",
+    "257": "Chausie",
+    "258": "Chinchilla",
+    "259": "Cornish Rex",
+    "260": "Cymric",
+    "261": "Devon Rex",
+    "262": "Dilute Calico",
+    "263": "Dilute Tortoiseshell",
+    "264": "Domestic Long Hair",
+    "265": "Domestic Medium Hair",
+    "266": "Domestic Short Hair",
+    "267": "Egyptian Mau",
+    "268": "Exotic Shorthair",
+    "269": "Extra-Toes Cat (Hemingway Polydactyl)",
+    "270": "Havana",
+    "271": "Himalayan",
+    "272": "Japanese Bobtail",
+    "273": "Javanese",
+    "274": "Korat",
+    "275": "LaPerm",
+    "276": "Maine Coon",
+    "277": "Manx",
+    "278": "Munchkin",
+    "279": "Nebelung",
+    "280": "Norwegian Forest Cat",
+    "281": "Ocicat",
+    "282": "Oriental Long Hair",
+    "283": "Oriental Short Hair",
+    "284": "Oriental Tabby",
+    "285": "Persian",
+    "286": "Pixie-Bob",
+    "287": "Ragamuffin",
+    "288": "Ragdoll",
+    "289": "Russian Blue",
+    "290": "Scottish Fold",
+    "291": "Selkirk Rex",
+    "292": "Siamese",
+    "293": "Siberian",
+    "294": "Silver",
+    "295": "Singapura",
+    "296": "Snowshoe",
+    "297": "Somali",
+    "298": "Sphynx (hairless cat)",
+    "299": "Tabby",
+    "300": "Tiger",
+    "301": "Tonkinese",
+    "302": "Torbie",
+    "303": "Tortoiseshell",
+    "304": "Turkish Angora",
+    "305": "Turkish Van",
+    "306": "Tuxedo"
+  },
+  "colors": [
+    {
+      "id": 1,
+      "name": "Black"
+    },
+    {
+      "id": 2,
+      "name": "Brown"
+    },
+    {
+      "id": 3,
+      "name": "Golden"
+    },
+    {
+      "id": 4,
+      "name": "Yellow"
+    },
+    {
+      "id": 5,
+      "name": "Cream"
+    },
+    {
+      "id": 6,
+      "name": "Gray"
+    },
+    {
+      "id": 7,
+      "name": "White"
+    }
+  ],
+  "color_id_to_name": {
+    "1": "Black",
+    "2": "Brown",
+    "3": "Golden",
+    "4": "Yellow",
+    "5": "Cream",
+    "6": "Gray",
+    "7": "White"
+  },
+  "states": [
+    {
+      "id": 41336,
+      "name": "Johor"
+    },
+    {
+      "id": 41325,
+      "name": "Kedah"
+    },
+    {
+      "id": 41367,
+      "name": "Kelantan"
+    },
+    {
+      "id": 41401,
+      "name": "Kuala Lumpur"
+    },
+    {
+      "id": 41415,
+      "name": "Labuan"
+    },
+    {
+      "id": 41324,
+      "name": "Melaka"
+    },
+    {
+      "id": 41332,
+      "name": "Negeri Sembilan"
+    },
+    {
+      "id": 41335,
+      "name": "Pahang"
+    },
+    {
+      "id": 41330,
+      "name": "Perak"
+    },
+    {
+      "id": 41380,
+      "name": "Perlis"
+    },
+    {
+      "id": 41327,
+      "name": "Pulau Pinang"
+    },
+    {
+      "id": 41345,
+      "name": "Sabah"
+    },
+    {
+      "id": 41342,
+      "name": "Sarawak"
+    },
+    {
+      "id": 41326,
+      "name": "Selangor"
+    },
+    {
+      "id": 41361,
+      "name": "Terengganu"
+    }
+  ],
+  "state_id_to_name": {
+    "41336": "Johor",
+    "41325": "Kedah",
+    "41367": "Kelantan",
+    "41401": "Kuala Lumpur",
+    "41415": "Labuan",
+    "41324": "Melaka",
+    "41332": "Negeri Sembilan",
+    "41335": "Pahang",
+    "41330": "Perak",
+    "41380": "Perlis",
+    "41327": "Pulau Pinang",
+    "41345": "Sabah",
+    "41342": "Sarawak",
+    "41326": "Selangor",
+    "41361": "Terengganu"
+  },
+  "feature_constants": {
+    "DOMESTIC_CAT_BREEDS": [
+      264,
+      265,
+      266
+    ],
+    "MIXED_DOG_BREED": 307,
+    "POPULAR_NAMED_BREEDS": [
+      20,
+      103,
+      109,
+      128,
+      141,
+      179,
+      189,
+      195,
+      205,
+      218,
+      247,
+      254,
+      285,
+      292,
+      299
+    ],
+    "STATE_CODES": {
+      "SELANGOR": 41326,
+      "KL": 41401,
+      "PENANG": 41327,
+      "JOHOR": 41336,
+      "PERAK": 41330
+    },
+    "REGEX_PATTERNS_CASE_INSENSITIVE": {
+      "PLACEHOLDER_NAME": "^(|no name.*|unnamed|puppy|puppies|kitten|kittens|dog|dogs|cat|cats|stray|baby|babies|\\d+)$",
+      "MALAY": "\\b(?:kucing|anjing|manja|vaksin|mandul|comel|bela|haiwan|tolong|rumah|saya|anak|bulu)\\b",
+      "CONTACT": "\\b(?:whatsapp|sms|call|contact|pm|inbox|phone|email|01\\d)\\b",
+      "MEDICAL": "\\b(?:vaccin|deworm|spay|neuter|steril|vet|clinic|healthy|flea|deflea|shot|medicat)\\b",
+      "PERSONALITY": "\\b(?:friendly|playful|gentle|shy|sweet|calm|active|affectionate|loving|manja|cuddly|smart|obedient|quiet)\\b",
+      "URGENCY": "\\b(?:urgent|stray|abandon|rescue|dump|shelter|save|help|foster|street|drain|rain)\\b",
+      "HOUSETRAINED": "\\b(?:litter|toilet|potty|house.?trained|crate|paper.?trained)\\b",
+      "FEE_MENTION": "\\b(?:rm\\s?\\d+|fee|deposit|subsid|reimburs|donat)\\b"
+    },
+    "CLIP_BOUNDS": {
+      "age_months": [
+        0.0,
+        240.0
+      ],
+      "quantity": [
+        1.0,
+        20.0
+      ],
+      "fee_myr": [
+        0.0,
+        3000.0
+      ],
+      "photo_amt": [
+        0.0,
+        30.0
+      ],
+      "video_amt": [
+        0.0,
+        10.0
+      ],
+      "name_char_len": [
+        0.0,
+        60.0
+      ],
+      "desc_char_len": [
+        0.0,
+        5000.0
+      ],
+      "desc_exclam_count": [
+        0.0,
+        20.0
+      ],
+      "desc_digit_count": [
+        0.0,
+        40.0
+      ]
+    },
+    "MODEL_A_FEATURES": [
+      "is_cat",
+      "age_months",
+      "log1p_age",
+      "is_baby_le2m",
+      "is_juvenile_3_6m",
+      "is_young_7_12m",
+      "is_adult_ge13m",
+      "is_senior_ge60m",
+      "age_is_year_multiple",
+      "is_mixed_breed",
+      "is_domestic_cat",
+      "has_second_breed",
+      "is_named_purebred",
+      "is_popular_named_breed",
+      "breed1_code",
+      "gender_male",
+      "gender_female",
+      "gender_mixed",
+      "color1_black",
+      "color1_brown",
+      "color1_light",
+      "num_colors",
+      "maturity_size",
+      "is_large_size",
+      "fur_length",
+      "is_long_fur",
+      "vacc_yes",
+      "vacc_unsure",
+      "deworm_yes",
+      "deworm_unsure",
+      "steril_yes",
+      "steril_unsure",
+      "med_yes_count",
+      "med_unsure_count",
+      "med_all_known",
+      "health_healthy",
+      "health_injured",
+      "quantity",
+      "log1p_quantity",
+      "is_litter_group",
+      "fee_myr",
+      "log1p_fee",
+      "is_free_fee",
+      "fee_per_pet",
+      "state_selangor",
+      "state_kl",
+      "state_penang",
+      "state_johor",
+      "state_perak",
+      "state_other",
+      "photo_amt",
+      "log1p_photo_amt",
+      "has_zero_photos",
+      "has_ge5_photos",
+      "photos_per_pet",
+      "has_video",
+      "has_real_name",
+      "name_char_len",
+      "name_has_digit",
+      "desc_char_len",
+      "log1p_desc_len",
+      "desc_word_count",
+      "desc_sentence_count",
+      "desc_upper_ratio",
+      "desc_exclam_count",
+      "desc_digit_count",
+      "desc_has_malay",
+      "desc_has_contact",
+      "desc_has_medical",
+      "desc_has_personality",
+      "desc_has_urgency",
+      "desc_has_housetrained",
+      "desc_has_fee_mention",
+      "listing_completeness_score",
+      "age_x_is_cat",
+      "age_x_steril_yes",
+      "age_x_vacc_yes",
+      "age_x_deworm_yes",
+      "age_x_is_mixed",
+      "photo_x_desc",
+      "med_age_ratio"
+    ],
+    "PAWPULARITY_RAW_FLAGS": [
+      "Subject Focus",
+      "Eyes",
+      "Face",
+      "Near",
+      "Action",
+      "Accessory",
+      "Group",
+      "Collage",
+      "Human",
+      "Occlusion",
+      "Info",
+      "Blur"
+    ],
+    "MODEL_C_FEATURES": [
+      "Subject Focus",
+      "Eyes",
+      "Face",
+      "Near",
+      "Action",
+      "Accessory",
+      "Group",
+      "Collage",
+      "Human",
+      "Occlusion",
+      "Info",
+      "Blur",
+      "clean_portrait_flag",
+      "degradation_count",
+      "face_without_eyes",
+      "eyes_without_face",
+      "blur_x_face",
+      "group_x_near",
+      "active_flags_count",
+      "human_x_occlusion"
+    ],
+    "ANTI_ABUSE_FEATURES": [
+      "inter_event_sec",
+      "dwell_time_sec",
+      "events_per_ip24_10m",
+      "accounts_per_device_24h",
+      "account_age_hours",
+      "target_rescuer_concentration",
+      "phash_min_hamming_dist",
+      "text_max_jaccard_sim",
+      "pledge_amount_myr",
+      "is_min_pledge_split",
+      "interaction_entropy",
+      "offpeak_sync_score",
+      "verified_payment_rail",
+      "prior_clean_sessions"
+    ]
+  },
+  "expected_days_linear_map": {
+    "formula": "expected_days = intercept + slope * P(LongStay)",
+    "intercept_days": 25.44,
+    "slope_days": 126.57
+  },
+  "malaysia_care_cost_model": {
+    "currency": "MYR",
+    "expected_days_by_speed": {
+      "0": 0.5,
+      "1": 4.0,
+      "2": 19.0,
+      "3": 60.0,
+      "4": 150.0
+    },
+    "monthly_care_myr": {
+      "cat": 120.0,
+      "dog_small": 165.0,
+      "dog_medium": 195.0,
+      "dog_large": 240.0
+    },
+    "one_time_medical_voucher_myr": {
+      "deworming": 15.0,
+      "vaccination": 45.0,
+      "sterilization_cat": 95.0,
+      "sterilization_dog": 160.0
+    }
+  },
+  "rescuer_scale_bayesian_priors": {
+    "unspecified": {
+      "label": "Intrinsic Pet Risk (No Scale Prior)",
+      "label_bm": "Risiko Intrinsik Haiwan",
+      "log_odds_shift": 0.0,
+      "empirical_actual_ls": 0.28,
+      "empirical_pred_ls": 0.28
+    },
+    "solo_1": {
+      "label": "Solo Independent Rescuer (1 pet)",
+      "label_bm": "Penyelamat Bebas Solo (1 haiwan)",
+      "log_odds_shift": 0.453,
+      "empirical_actual_ls": 0.4352,
+      "empirical_pred_ls": 0.3288,
+      "dev_n": 3263
+    },
+    "micro_2_5": {
+      "label": "Small Independent Rescuer (2-5 pets)",
+      "label_bm": "Penyelamat Kecil (2-5 haiwan)",
+      "log_odds_shift": 0.0595,
+      "empirical_actual_ls": 0.3063,
+      "empirical_pred_ls": 0.2938,
+      "dev_n": 3278
+    },
+    "foster_6_20": {
+      "label": "Foster Group / Rescue Team (6-20 pets)",
+      "label_bm": "Kumpulan Foster (6-20 haiwan)",
+      "log_odds_shift": -0.2997,
+      "empirical_actual_ls": 0.1985,
+      "empirical_pred_ls": 0.2505,
+      "dev_n": 2599
+    },
+    "mid_shelter_21_50": {
+      "label": "Medium Shelter (21-50 pets)",
+      "label_bm": "Pusat Perlindungan Sederhana (21-50)",
+      "log_odds_shift": -0.1314,
+      "empirical_actual_ls": 0.2345,
+      "empirical_pred_ls": 0.2589,
+      "dev_n": 1552
+    },
+    "established_shelter_51plus": {
+      "label": "Established Shelter (51+ pets)",
+      "label_bm": "Pusat Perlindungan Besar (51+)",
+      "log_odds_shift": -0.6703,
+      "empirical_actual_ls": 0.1362,
+      "empirical_pred_ls": 0.2356,
+      "dev_n": 2159
+    }
+  }
+}

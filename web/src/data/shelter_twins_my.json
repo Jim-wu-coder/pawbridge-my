@@ -1,0 +1,2164 @@
+{
+  "schema_version": "phase1a-v1",
+  "generated_utc": "2026-12-25T09:18:40.140277+00:00",
+  "compliance_note": "100% anonymized synthetic Malaysian shelter archetypes statistically grounded in 85% Dev distributions. Zero PII, zero real PetIDs/RescuerIDs, zero scraping of live petfinder.my.",
+  "dev_distribution_reference": {
+    "dog_dev_n": 6875,
+    "cat_dev_n": 5976,
+    "top_states_dev": {
+      "41326": 7275,
+      "41401": 3382,
+      "41327": 768,
+      "41336": 461,
+      "41330": 355,
+      "41332": 234,
+      "41324": 129,
+      "41325": 104
+    }
+  },
+  "count": 30,
+  "species_counts": {
+    "Dog": 17,
+    "Cat": 13
+  },
+  "mean_intrinsic_risk": 0.5754,
+  "mean_capacity_adjusted_risk": 0.6178,
+  "archetypes": [
+    {
+      "twin_id": "MY-TWIN-01",
+      "name": "Kopi",
+      "species": "Dog",
+      "breed_name": "Mixed Breed",
+      "color_name": "Black",
+      "color_group": "Black",
+      "state_name": "Pulau Pinang",
+      "age_months": 18,
+      "age_band": "young",
+      "rescuer_tier": "solo_1",
+      "rescuer_tier_label": "Solo Independent Rescuer (1 pet)",
+      "bio_en": "Found near a Penang hawker centre; shy at first but warms up gently for biscuits. Needs full vet check and clearer daylight portraits.",
+      "bio_bm": "Dijumpai berhampiran gerai Pulau Pinang; agak pemalu pada mulanya tetapi sangat manja. Perlukan pemeriksaan vet.",
+      "listing_input": {
+        "Type": 1,
+        "Name": "Kopi",
+        "Age": 18,
+        "Breed1": 307,
+        "Breed2": 0,
+        "Gender": 1,
+        "Color1": 1,
+        "Color2": 2,
+        "Color3": 0,
+        "MaturitySize": 2,
+        "FurLength": 1,
+        "Vaccinated": 3,
+        "Dewormed": 2,
+        "Sterilized": 2,
+        "Health": 1,
+        "Quantity": 1,
+        "Fee": 0,
+        "State": 41327,
+        "VideoAmt": 0,
+        "Description": "Found near a Penang hawker centre; shy at first but warms up gently for biscuits. Needs full vet check and clearer daylight portraits.",
+        "PhotoAmt": 1.0
+      },
+      "model_a_intrinsic_risk": 0.5715,
+      "capacity_adjusted_risk": 0.6772,
+      "risk_tier": "CRITICAL",
+      "expected_days_in_care": 97.8,
+      "monthly_care_myr": 195.0,
+      "medical_voucher_gap_myr": 220.0,
+      "total_care_gap_myr": 855.55,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.4975,
+        "delta_risk": -0.074,
+        "est_days_saved": 9.1,
+        "est_myr_saved": 59.2
+      },
+      "milestones": [
+        {
+          "id": "deworm",
+          "label": "Deworming Voucher",
+          "label_bm": "Baucar Ubat Cacing",
+          "amount_myr": 15
+        },
+        {
+          "id": "vaccine",
+          "label": "Core Vaccination",
+          "label_bm": "Vaksinasi Asas",
+          "amount_myr": 45
+        },
+        {
+          "id": "sterilize",
+          "label": "Spay/Neuter Welfare Voucher",
+          "label_bm": "Baucar Pemandulan",
+          "amount_myr": 160
+        },
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 45
+        }
+      ]
+    },
+    {
+      "twin_id": "MY-TWIN-02",
+      "name": "Mochi",
+      "species": "Cat",
+      "breed_name": "Domestic Short Hair",
+      "color_name": "Black",
+      "color_group": "Black",
+      "state_name": "Kuala Lumpur",
+      "age_months": 14,
+      "age_band": "young",
+      "rescuer_tier": "solo_1",
+      "rescuer_tier_label": "Solo Independent Rescuer (1 pet)",
+      "bio_en": "Quiet tuxedo cat rescued from a Cheras carpark in KL. Calm indoor companion waiting over 3 months without inquiries.",
+      "bio_bm": "Kucing tuxedo tenang diselamatkan di Cheras, KL. Suka duduk dalam rumah dan sedang menunggu keluarga baru.",
+      "listing_input": {
+        "Type": 2,
+        "Name": "Mochi",
+        "Age": 14,
+        "Breed1": 266,
+        "Breed2": 0,
+        "Gender": 2,
+        "Color1": 1,
+        "Color2": 7,
+        "Color3": 0,
+        "MaturitySize": 2,
+        "FurLength": 1,
+        "Vaccinated": 2,
+        "Dewormed": 2,
+        "Sterilized": 2,
+        "Health": 1,
+        "Quantity": 1,
+        "Fee": 0,
+        "State": 41401,
+        "VideoAmt": 0,
+        "Description": "Quiet tuxedo cat rescued from a Cheras carpark in KL. Calm indoor companion waiting over 3 months without inquiries.",
+        "PhotoAmt": 1.0
+      },
+      "model_a_intrinsic_risk": 0.5305,
+      "capacity_adjusted_risk": 0.6399,
+      "risk_tier": "CRITICAL",
+      "expected_days_in_care": 92.6,
+      "monthly_care_myr": 120.0,
+      "medical_voucher_gap_myr": 155.0,
+      "total_care_gap_myr": 525.34,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.3514,
+        "delta_risk": -0.1791,
+        "est_days_saved": 22.1,
+        "est_myr_saved": 88.2
+      },
+      "milestones": [
+        {
+          "id": "deworm",
+          "label": "Deworming Voucher",
+          "label_bm": "Baucar Ubat Cacing",
+          "amount_myr": 15
+        },
+        {
+          "id": "vaccine",
+          "label": "Core Vaccination",
+          "label_bm": "Vaksinasi Asas",
+          "amount_myr": 45
+        },
+        {
+          "id": "sterilize",
+          "label": "Spay/Neuter Welfare Voucher",
+          "label_bm": "Baucar Pemandulan",
+          "amount_myr": 95
+        },
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 30
+        }
+      ]
+    },
+    {
+      "twin_id": "MY-TWIN-03",
+      "name": "Oyen",
+      "species": "Cat",
+      "breed_name": "Domestic Short Hair",
+      "color_name": "Yellow",
+      "color_group": "Golden/Yellow",
+      "state_name": "Selangor",
+      "age_months": 24,
+      "age_band": "adult",
+      "rescuer_tier": "micro_2_5",
+      "rescuer_tier_label": "Small Independent Rescuer (2-5 pets)",
+      "bio_en": "Classic Malaysian ginger tom rescued in Shah Alam, Selangor. Loves chin scratches; medical records still marked 'Not Sure'.",
+      "bio_bm": "Kucing oren klasik dari Shah Alam, Selangor. Sangat suka dibelai; rekod vaksinasi masih belum disahkan.",
+      "listing_input": {
+        "Type": 2,
+        "Name": "Oyen",
+        "Age": 24,
+        "Breed1": 266,
+        "Breed2": 0,
+        "Gender": 1,
+        "Color1": 4,
+        "Color2": 7,
+        "Color3": 0,
+        "MaturitySize": 2,
+        "FurLength": 1,
+        "Vaccinated": 3,
+        "Dewormed": 3,
+        "Sterilized": 2,
+        "Health": 1,
+        "Quantity": 1,
+        "Fee": 0,
+        "State": 41326,
+        "VideoAmt": 0,
+        "Description": "Classic Malaysian ginger tom rescued in Shah Alam, Selangor. Loves chin scratches; medical records still marked 'Not Sure'.",
+        "PhotoAmt": 2.0
+      },
+      "model_a_intrinsic_risk": 0.4257,
+      "capacity_adjusted_risk": 0.4403,
+      "risk_tier": "HIGH",
+      "expected_days_in_care": 79.3,
+      "monthly_care_myr": 120.0,
+      "medical_voucher_gap_myr": 155.0,
+      "total_care_gap_myr": 472.27,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.293,
+        "delta_risk": -0.1327,
+        "est_days_saved": 16.3,
+        "est_myr_saved": 65.4
+      },
+      "milestones": [
+        {
+          "id": "deworm",
+          "label": "Deworming Voucher",
+          "label_bm": "Baucar Ubat Cacing",
+          "amount_myr": 15
+        },
+        {
+          "id": "vaccine",
+          "label": "Core Vaccination",
+          "label_bm": "Vaksinasi Asas",
+          "amount_myr": 45
+        },
+        {
+          "id": "sterilize",
+          "label": "Spay/Neuter Welfare Voucher",
+          "label_bm": "Baucar Pemandulan",
+          "amount_myr": 95
+        },
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 30
+        }
+      ]
+    },
+    {
+      "twin_id": "MY-TWIN-04",
+      "name": "Biscuit",
+      "species": "Dog",
+      "breed_name": "Mixed Breed",
+      "color_name": "Brown",
+      "color_group": "Brown",
+      "state_name": "Selangor",
+      "age_months": 36,
+      "age_band": "adult",
+      "rescuer_tier": "foster_6_20",
+      "rescuer_tier_label": "Foster Group / Rescue Team (6-20 pets)",
+      "bio_en": "Loyal brown kampung dog at a Subang foster home. Gentle with older kids, house-trained, overlooked due to adult age and medium-large build.",
+      "bio_bm": "Anjing kampung coklat yang setia di rumah foster Subang. Baik dengan keluarga tetapi sering terlepas pandang kerana dewasa.",
+      "listing_input": {
+        "Type": 1,
+        "Name": "Biscuit",
+        "Age": 36,
+        "Breed1": 307,
+        "Breed2": 0,
+        "Gender": 2,
+        "Color1": 2,
+        "Color2": 5,
+        "Color3": 0,
+        "MaturitySize": 3,
+        "FurLength": 1,
+        "Vaccinated": 1,
+        "Dewormed": 1,
+        "Sterilized": 1,
+        "Health": 1,
+        "Quantity": 1,
+        "Fee": 0,
+        "State": 41326,
+        "VideoAmt": 0,
+        "Description": "Loyal brown kampung dog at a Subang foster home. Gentle with older kids, house-trained, overlooked due to adult age and medium-large build.",
+        "PhotoAmt": 2.0
+      },
+      "model_a_intrinsic_risk": 0.7119,
+      "capacity_adjusted_risk": 0.6467,
+      "risk_tier": "CRITICAL",
+      "expected_days_in_care": 115.5,
+      "monthly_care_myr": 240.0,
+      "medical_voucher_gap_myr": 0.0,
+      "total_care_gap_myr": 924.32,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.6378,
+        "delta_risk": -0.0741,
+        "est_days_saved": 9.1,
+        "est_myr_saved": 73.0
+      },
+      "milestones": [
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 45
+        }
+      ]
+    },
+    {
+      "twin_id": "MY-TWIN-05",
+      "name": "Teh Tarik",
+      "species": "Dog",
+      "breed_name": "Mixed Breed",
+      "color_name": "Brown",
+      "color_group": "Brown",
+      "state_name": "Perak",
+      "age_months": 10,
+      "age_band": "young",
+      "rescuer_tier": "solo_1",
+      "rescuer_tier_label": "Solo Independent Rescuer (1 pet)",
+      "bio_en": "Sweet caramel-brown young dog rescued near Ipoh, Perak. Currently has 0 photos uploaded and minimal bio text.",
+      "bio_bm": "Anjing muda coklat karamel diselamatkan di Ipoh, Perak. Belum ada gambar dimuat naik.",
+      "listing_input": {
+        "Type": 1,
+        "Name": "Teh Tarik",
+        "Age": 10,
+        "Breed1": 307,
+        "Breed2": 0,
+        "Gender": 1,
+        "Color1": 2,
+        "Color2": 3,
+        "Color3": 0,
+        "MaturitySize": 2,
+        "FurLength": 1,
+        "Vaccinated": 2,
+        "Dewormed": 2,
+        "Sterilized": 2,
+        "Health": 1,
+        "Quantity": 1,
+        "Fee": 0,
+        "State": 41330,
+        "VideoAmt": 0,
+        "Description": "Sweet caramel-brown young dog rescued near Ipoh, Perak. Currently has 0 photos uploaded and minimal bio text.",
+        "PhotoAmt": 0.0
+      },
+      "model_a_intrinsic_risk": 0.7752,
+      "capacity_adjusted_risk": 0.8444,
+      "risk_tier": "CRITICAL",
+      "expected_days_in_care": 123.6,
+      "monthly_care_myr": 195.0,
+      "medical_voucher_gap_myr": 220.0,
+      "total_care_gap_myr": 1023.14,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.3366,
+        "delta_risk": -0.4387,
+        "est_days_saved": 54.0,
+        "est_myr_saved": 351.3
+      },
+      "milestones": [
+        {
+          "id": "deworm",
+          "label": "Deworming Voucher",
+          "label_bm": "Baucar Ubat Cacing",
+          "amount_myr": 15
+        },
+        {
+          "id": "vaccine",
+          "label": "Core Vaccination",
+          "label_bm": "Vaksinasi Asas",
+          "amount_myr": 45
+        },
+        {
+          "id": "sterilize",
+          "label": "Spay/Neuter Welfare Voucher",
+          "label_bm": "Baucar Pemandulan",
+          "amount_myr": 160
+        },
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 45
+        }
+      ]
+    },
+    {
+      "twin_id": "MY-TWIN-06",
+      "name": "Cendol",
+      "species": "Cat",
+      "breed_name": "Domestic Medium Hair",
+      "color_name": "Gray",
+      "color_group": "Light/Gray",
+      "state_name": "Pulau Pinang",
+      "age_months": 9,
+      "age_band": "young",
+      "rescuer_tier": "solo_1",
+      "rescuer_tier_label": "Solo Independent Rescuer (1 pet)",
+      "bio_en": "Soft grey medium-hair cat in Butterworth, Penang. Friendly once settled; needs vaccination voucher and sunlit photo set.",
+      "bio_bm": "Kucing kelabu berbulu sederhana di Butterworth, Pulau Pinang. Mesra selepas selesa; perlukan baucar vaksin.",
+      "listing_input": {
+        "Type": 2,
+        "Name": "Cendol",
+        "Age": 9,
+        "Breed1": 265,
+        "Breed2": 0,
+        "Gender": 2,
+        "Color1": 6,
+        "Color2": 7,
+        "Color3": 0,
+        "MaturitySize": 2,
+        "FurLength": 2,
+        "Vaccinated": 2,
+        "Dewormed": 1,
+        "Sterilized": 2,
+        "Health": 1,
+        "Quantity": 1,
+        "Fee": 0,
+        "State": 41327,
+        "VideoAmt": 0,
+        "Description": "Soft grey medium-hair cat in Butterworth, Penang. Friendly once settled; needs vaccination voucher and sunlit photo set.",
+        "PhotoAmt": 1.0
+      },
+      "model_a_intrinsic_risk": 0.4888,
+      "capacity_adjusted_risk": 0.6006,
+      "risk_tier": "CRITICAL",
+      "expected_days_in_care": 87.3,
+      "monthly_care_myr": 120.0,
+      "medical_voucher_gap_myr": 140.0,
+      "total_care_gap_myr": 489.22,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.3042,
+        "delta_risk": -0.1846,
+        "est_days_saved": 22.7,
+        "est_myr_saved": 90.9
+      },
+      "milestones": [
+        {
+          "id": "vaccine",
+          "label": "Core Vaccination",
+          "label_bm": "Vaksinasi Asas",
+          "amount_myr": 45
+        },
+        {
+          "id": "sterilize",
+          "label": "Spay/Neuter Welfare Voucher",
+          "label_bm": "Baucar Pemandulan",
+          "amount_myr": 95
+        },
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 30
+        }
+      ]
+    },
+    {
+      "twin_id": "MY-TWIN-07",
+      "name": "Milo",
+      "species": "Dog",
+      "breed_name": "Mixed Breed",
+      "color_name": "Black",
+      "color_group": "Black",
+      "state_name": "Kuala Lumpur",
+      "age_months": 48,
+      "age_band": "adult",
+      "rescuer_tier": "mid_shelter_21_50",
+      "rescuer_tier_label": "Medium Shelter (21-50 pets)",
+      "bio_en": "Calm 4-year-old black dog in Kuala Lumpur shelter. Walks neatly on leash; faces classic black-coat adult adoption barrier.",
+      "bio_bm": "Anjing hitam berusia 4 tahun yang tenang di pusat perlindungan KL. Patuh berjalan dengan tali.",
+      "listing_input": {
+        "Type": 1,
+        "Name": "Milo",
+        "Age": 48,
+        "Breed1": 307,
+        "Breed2": 0,
+        "Gender": 1,
+        "Color1": 1,
+        "Color2": 0,
+        "Color3": 0,
+        "MaturitySize": 3,
+        "FurLength": 1,
+        "Vaccinated": 1,
+        "Dewormed": 1,
+        "Sterilized": 1,
+        "Health": 1,
+        "Quantity": 1,
+        "Fee": 50,
+        "State": 41401,
+        "VideoAmt": 0,
+        "Description": "Calm 4-year-old black dog in Kuala Lumpur shelter. Walks neatly on leash; faces classic black-coat adult adoption barrier.",
+        "PhotoAmt": 2.0
+      },
+      "model_a_intrinsic_risk": 0.712,
+      "capacity_adjusted_risk": 0.6843,
+      "risk_tier": "CRITICAL",
+      "expected_days_in_care": 115.6,
+      "monthly_care_myr": 240.0,
+      "medical_voucher_gap_myr": 0.0,
+      "total_care_gap_myr": 924.46,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.6085,
+        "delta_risk": -0.1034,
+        "est_days_saved": 12.7,
+        "est_myr_saved": 102.0
+      },
+      "milestones": [
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 45
+        }
+      ]
+    },
+    {
+      "twin_id": "MY-TWIN-08",
+      "name": "Susu",
+      "species": "Cat",
+      "breed_name": "Domestic Short Hair",
+      "color_name": "White",
+      "color_group": "Light/Gray",
+      "state_name": "Johor",
+      "age_months": 30,
+      "age_band": "adult",
+      "rescuer_tier": "solo_1",
+      "rescuer_tier_label": "Solo Independent Rescuer (1 pet)",
+      "bio_en": "White-and-grey adult cat rescued in Johor Bahru. Quiet, tidy litter user needing deworming and basic vaccination.",
+      "bio_bm": "Kucing dewasa putih kelabu di Johor Bahru. Pembersih dan pandai guna pasir kucing.",
+      "listing_input": {
+        "Type": 2,
+        "Name": "Susu",
+        "Age": 30,
+        "Breed1": 266,
+        "Breed2": 0,
+        "Gender": 2,
+        "Color1": 7,
+        "Color2": 6,
+        "Color3": 0,
+        "MaturitySize": 1,
+        "FurLength": 1,
+        "Vaccinated": 3,
+        "Dewormed": 2,
+        "Sterilized": 2,
+        "Health": 1,
+        "Quantity": 1,
+        "Fee": 0,
+        "State": 41336,
+        "VideoAmt": 0,
+        "Description": "White-and-grey adult cat rescued in Johor Bahru. Quiet, tidy litter user needing deworming and basic vaccination.",
+        "PhotoAmt": 1.0
+      },
+      "model_a_intrinsic_risk": 0.418,
+      "capacity_adjusted_risk": 0.5305,
+      "risk_tier": "HIGH",
+      "expected_days_in_care": 78.3,
+      "monthly_care_myr": 120.0,
+      "medical_voucher_gap_myr": 155.0,
+      "total_care_gap_myr": 468.39,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.2671,
+        "delta_risk": -0.1509,
+        "est_days_saved": 18.6,
+        "est_myr_saved": 74.4
+      },
+      "milestones": [
+        {
+          "id": "deworm",
+          "label": "Deworming Voucher",
+          "label_bm": "Baucar Ubat Cacing",
+          "amount_myr": 15
+        },
+        {
+          "id": "vaccine",
+          "label": "Core Vaccination",
+          "label_bm": "Vaksinasi Asas",
+          "amount_myr": 45
+        },
+        {
+          "id": "sterilize",
+          "label": "Spay/Neuter Welfare Voucher",
+          "label_bm": "Baucar Pemandulan",
+          "amount_myr": 95
+        },
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 30
+        }
+      ]
+    },
+    {
+      "twin_id": "MY-TWIN-09",
+      "name": "Kaya",
+      "species": "Dog",
+      "breed_name": "Mixed Breed",
+      "color_name": "Golden",
+      "color_group": "Golden/Yellow",
+      "state_name": "Selangor",
+      "age_months": 15,
+      "age_band": "young",
+      "rescuer_tier": "solo_1",
+      "rescuer_tier_label": "Solo Independent Rescuer (1 pet)",
+      "bio_en": "Golden-tan stray rescued in Klang, Selangor. Alert and affectionate; needs medical intake and 5 clear outdoor photos.",
+      "bio_bm": "Anjing warna keemasan diselamatkan di Klang, Selangor. Ceria dan manja; perlukan vaksinasi asas.",
+      "listing_input": {
+        "Type": 1,
+        "Name": "Kaya",
+        "Age": 15,
+        "Breed1": 307,
+        "Breed2": 0,
+        "Gender": 2,
+        "Color1": 3,
+        "Color2": 5,
+        "Color3": 0,
+        "MaturitySize": 2,
+        "FurLength": 1,
+        "Vaccinated": 2,
+        "Dewormed": 2,
+        "Sterilized": 2,
+        "Health": 1,
+        "Quantity": 1,
+        "Fee": 0,
+        "State": 41326,
+        "VideoAmt": 0,
+        "Description": "Golden-tan stray rescued in Klang, Selangor. Alert and affectionate; needs medical intake and 5 clear outdoor photos.",
+        "PhotoAmt": 1.0
+      },
+      "model_a_intrinsic_risk": 0.5299,
+      "capacity_adjusted_risk": 0.6394,
+      "risk_tier": "CRITICAL",
+      "expected_days_in_care": 92.5,
+      "monthly_care_myr": 195.0,
+      "medical_voucher_gap_myr": 220.0,
+      "total_care_gap_myr": 821.29,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.3286,
+        "delta_risk": -0.2013,
+        "est_days_saved": 24.8,
+        "est_myr_saved": 161.2
+      },
+      "milestones": [
+        {
+          "id": "deworm",
+          "label": "Deworming Voucher",
+          "label_bm": "Baucar Ubat Cacing",
+          "amount_myr": 15
+        },
+        {
+          "id": "vaccine",
+          "label": "Core Vaccination",
+          "label_bm": "Vaksinasi Asas",
+          "amount_myr": 45
+        },
+        {
+          "id": "sterilize",
+          "label": "Spay/Neuter Welfare Voucher",
+          "label_bm": "Baucar Pemandulan",
+          "amount_myr": 160
+        },
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 45
+        }
+      ]
+    },
+    {
+      "twin_id": "MY-TWIN-10",
+      "name": "Pandan",
+      "species": "Cat",
+      "breed_name": "Domestic Short Hair",
+      "color_name": "Black",
+      "color_group": "Black",
+      "state_name": "Kuala Lumpur",
+      "age_months": 42,
+      "age_band": "adult",
+      "rescuer_tier": "foster_6_20",
+      "rescuer_tier_label": "Foster Group / Rescue Team (6-20 pets)",
+      "bio_en": "Mature black-brown cat recovering from minor ear mite treatment in KL. Very gentle senior-leaning indoor cuddle buddy.",
+      "bio_bm": "Kucing matang di KL yang semakin pulih daripada jangkitan telinga ringan. Sangat lembut dan manja.",
+      "listing_input": {
+        "Type": 2,
+        "Name": "Pandan",
+        "Age": 42,
+        "Breed1": 266,
+        "Breed2": 0,
+        "Gender": 1,
+        "Color1": 1,
+        "Color2": 2,
+        "Color3": 0,
+        "MaturitySize": 2,
+        "FurLength": 1,
+        "Vaccinated": 1,
+        "Dewormed": 1,
+        "Sterilized": 1,
+        "Health": 2,
+        "Quantity": 1,
+        "Fee": 0,
+        "State": 41401,
+        "VideoAmt": 0,
+        "Description": "Mature black-brown cat recovering from minor ear mite treatment in KL. Very gentle senior-leaning indoor cuddle buddy.",
+        "PhotoAmt": 2.0
+      },
+      "model_a_intrinsic_risk": 0.5363,
+      "capacity_adjusted_risk": 0.4615,
+      "risk_tier": "HIGH",
+      "expected_days_in_care": 93.3,
+      "monthly_care_myr": 120.0,
+      "medical_voucher_gap_myr": 0.0,
+      "total_care_gap_myr": 373.28,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.4592,
+        "delta_risk": -0.0771,
+        "est_days_saved": 9.5,
+        "est_myr_saved": 38.0
+      },
+      "milestones": [
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 30
+        }
+      ]
+    },
+    {
+      "twin_id": "MY-TWIN-11",
+      "name": "Laksa",
+      "species": "Dog",
+      "breed_name": "Mixed Breed",
+      "color_name": "Brown",
+      "color_group": "Brown",
+      "state_name": "Kedah",
+      "age_months": 20,
+      "age_band": "adult",
+      "rescuer_tier": "solo_1",
+      "rescuer_tier_label": "Solo Independent Rescuer (1 pet)",
+      "bio_en": "Large brown-black kampung dog rescued in Alor Setar, Kedah. Protective yet polite; all medical fields currently 'Not Sure'.",
+      "bio_bm": "Anjing kampung besar di Alor Setar, Kedah. Status kesihatan masih belum direkodkan.",
+      "listing_input": {
+        "Type": 1,
+        "Name": "Laksa",
+        "Age": 20,
+        "Breed1": 307,
+        "Breed2": 0,
+        "Gender": 1,
+        "Color1": 2,
+        "Color2": 1,
+        "Color3": 0,
+        "MaturitySize": 3,
+        "FurLength": 1,
+        "Vaccinated": 3,
+        "Dewormed": 3,
+        "Sterilized": 3,
+        "Health": 1,
+        "Quantity": 1,
+        "Fee": 0,
+        "State": 41325,
+        "VideoAmt": 0,
+        "Description": "Large brown-black kampung dog rescued in Alor Setar, Kedah. Protective yet polite; all medical fields currently 'Not Sure'.",
+        "PhotoAmt": 1.0
+      },
+      "model_a_intrinsic_risk": 0.7967,
+      "capacity_adjusted_risk": 0.8604,
+      "risk_tier": "CRITICAL",
+      "expected_days_in_care": 126.3,
+      "monthly_care_myr": 240.0,
+      "medical_voucher_gap_myr": 220.0,
+      "total_care_gap_myr": 1230.21,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.5554,
+        "delta_risk": -0.2413,
+        "est_days_saved": 29.7,
+        "est_myr_saved": 237.8
+      },
+      "milestones": [
+        {
+          "id": "deworm",
+          "label": "Deworming Voucher",
+          "label_bm": "Baucar Ubat Cacing",
+          "amount_myr": 15
+        },
+        {
+          "id": "vaccine",
+          "label": "Core Vaccination",
+          "label_bm": "Vaksinasi Asas",
+          "amount_myr": 45
+        },
+        {
+          "id": "sterilize",
+          "label": "Spay/Neuter Welfare Voucher",
+          "label_bm": "Baucar Pemandulan",
+          "amount_myr": 160
+        },
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 45
+        }
+      ]
+    },
+    {
+      "twin_id": "MY-TWIN-12",
+      "name": "Boba",
+      "species": "Cat",
+      "breed_name": "Domestic Short Hair",
+      "color_name": "Black",
+      "color_group": "Black",
+      "state_name": "Selangor",
+      "age_months": 7,
+      "age_band": "young",
+      "rescuer_tier": "solo_1",
+      "rescuer_tier_label": "Solo Independent Rescuer (1 pet)",
+      "bio_en": "Sleek black young cat in Petaling Jaya, Selangor. Playful and curious; low-light smartphone photo hurts visibility.",
+      "bio_bm": "Kucing hitam muda di Petaling Jaya, Selangor. Aktif bermain; gambar gelap menyukarkan orang ramai nampak kecomelannya.",
+      "listing_input": {
+        "Type": 2,
+        "Name": "Boba",
+        "Age": 7,
+        "Breed1": 266,
+        "Breed2": 0,
+        "Gender": 1,
+        "Color1": 1,
+        "Color2": 0,
+        "Color3": 0,
+        "MaturitySize": 1,
+        "FurLength": 1,
+        "Vaccinated": 2,
+        "Dewormed": 2,
+        "Sterilized": 2,
+        "Health": 1,
+        "Quantity": 1,
+        "Fee": 0,
+        "State": 41326,
+        "VideoAmt": 0,
+        "Description": "Sleek black young cat in Petaling Jaya, Selangor. Playful and curious; low-light smartphone photo hurts visibility.",
+        "PhotoAmt": 1.0
+      },
+      "model_a_intrinsic_risk": 0.4519,
+      "capacity_adjusted_risk": 0.5647,
+      "risk_tier": "CRITICAL",
+      "expected_days_in_care": 82.6,
+      "monthly_care_myr": 120.0,
+      "medical_voucher_gap_myr": 155.0,
+      "total_care_gap_myr": 485.57,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.2503,
+        "delta_risk": -0.2016,
+        "est_days_saved": 24.8,
+        "est_myr_saved": 99.3
+      },
+      "milestones": [
+        {
+          "id": "deworm",
+          "label": "Deworming Voucher",
+          "label_bm": "Baucar Ubat Cacing",
+          "amount_myr": 15
+        },
+        {
+          "id": "vaccine",
+          "label": "Core Vaccination",
+          "label_bm": "Vaksinasi Asas",
+          "amount_myr": 45
+        },
+        {
+          "id": "sterilize",
+          "label": "Spay/Neuter Welfare Voucher",
+          "label_bm": "Baucar Pemandulan",
+          "amount_myr": 95
+        },
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 30
+        }
+      ]
+    },
+    {
+      "twin_id": "MY-TWIN-13",
+      "name": "Chai",
+      "species": "Dog",
+      "breed_name": "Mixed Breed",
+      "color_name": "Cream",
+      "color_group": "Light/Gray",
+      "state_name": "Selangor",
+      "age_months": 60,
+      "age_band": "senior",
+      "rescuer_tier": "established_shelter_51plus",
+      "rescuer_tier_label": "Established Shelter (51+ pets)",
+      "bio_en": "Senior 5-year-old cream-brown dog in Selangor sanctuary. Calm couch companion needing senior upkeep support.",
+      "bio_bm": "Anjing senior 5 tahun berwarna krim coklat di Selangor. Sangat tenang dan sesuai untuk keluarga tenang.",
+      "listing_input": {
+        "Type": 1,
+        "Name": "Chai",
+        "Age": 60,
+        "Breed1": 307,
+        "Breed2": 0,
+        "Gender": 2,
+        "Color1": 5,
+        "Color2": 2,
+        "Color3": 0,
+        "MaturitySize": 2,
+        "FurLength": 2,
+        "Vaccinated": 1,
+        "Dewormed": 1,
+        "Sterilized": 1,
+        "Health": 1,
+        "Quantity": 1,
+        "Fee": 0,
+        "State": 41326,
+        "VideoAmt": 0,
+        "Description": "Senior 5-year-old cream-brown dog in Selangor sanctuary. Calm couch companion needing senior upkeep support.",
+        "PhotoAmt": 3.0
+      },
+      "model_a_intrinsic_risk": 0.6194,
+      "capacity_adjusted_risk": 0.4543,
+      "risk_tier": "HIGH",
+      "expected_days_in_care": 103.8,
+      "monthly_care_myr": 195.0,
+      "medical_voucher_gap_myr": 0.0,
+      "total_care_gap_myr": 674.92,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.5419,
+        "delta_risk": -0.0775,
+        "est_days_saved": 9.5,
+        "est_myr_saved": 62.0
+      },
+      "milestones": [
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 45
+        }
+      ]
+    },
+    {
+      "twin_id": "MY-TWIN-14",
+      "name": "Putih",
+      "species": "Dog",
+      "breed_name": "Mixed Breed",
+      "color_name": "White",
+      "color_group": "Light/Gray",
+      "state_name": "Sarawak",
+      "age_months": 12,
+      "age_band": "young",
+      "rescuer_tier": "micro_2_5",
+      "rescuer_tier_label": "Small Independent Rescuer (2-5 pets)",
+      "bio_en": "White kampung mix rescued in Kuching, Sarawak. Cheerful personality; remote state listings face longer waits.",
+      "bio_bm": "Anjing putih di Kuching, Sarawak. Periang tetapi penyenaraian luar Lembah Klang mengambil masa lebih lama.",
+      "listing_input": {
+        "Type": 1,
+        "Name": "Putih",
+        "Age": 12,
+        "Breed1": 307,
+        "Breed2": 0,
+        "Gender": 2,
+        "Color1": 7,
+        "Color2": 5,
+        "Color3": 0,
+        "MaturitySize": 2,
+        "FurLength": 1,
+        "Vaccinated": 2,
+        "Dewormed": 1,
+        "Sterilized": 2,
+        "Health": 1,
+        "Quantity": 1,
+        "Fee": 0,
+        "State": 41342,
+        "VideoAmt": 0,
+        "Description": "White kampung mix rescued in Kuching, Sarawak. Cheerful personality; remote state listings face longer waits.",
+        "PhotoAmt": 1.0
+      },
+      "model_a_intrinsic_risk": 0.7005,
+      "capacity_adjusted_risk": 0.7128,
+      "risk_tier": "CRITICAL",
+      "expected_days_in_care": 114.1,
+      "monthly_care_myr": 195.0,
+      "medical_voucher_gap_myr": 205.0,
+      "total_care_gap_myr": 946.67,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.4439,
+        "delta_risk": -0.2566,
+        "est_days_saved": 31.6,
+        "est_myr_saved": 205.5
+      },
+      "milestones": [
+        {
+          "id": "vaccine",
+          "label": "Core Vaccination",
+          "label_bm": "Vaksinasi Asas",
+          "amount_myr": 45
+        },
+        {
+          "id": "sterilize",
+          "label": "Spay/Neuter Welfare Voucher",
+          "label_bm": "Baucar Pemandulan",
+          "amount_myr": 160
+        },
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 45
+        }
+      ]
+    },
+    {
+      "twin_id": "MY-TWIN-15",
+      "name": "Belang",
+      "species": "Cat",
+      "breed_name": "Tabby",
+      "color_name": "Brown",
+      "color_group": "Brown",
+      "state_name": "Perak",
+      "age_months": 18,
+      "age_band": "young",
+      "rescuer_tier": "solo_1",
+      "rescuer_tier_label": "Solo Independent Rescuer (1 pet)",
+      "bio_en": "Classic brown tabby cat in Taiping, Perak. Gentle around people; needs deworming, vaccination, and brighter framing.",
+      "bio_bm": "Kucing belang coklat di Taiping, Perak. Jinak dengan manusia; perlukan ubat cacing dan vaksin.",
+      "listing_input": {
+        "Type": 2,
+        "Name": "Belang",
+        "Age": 18,
+        "Breed1": 299,
+        "Breed2": 0,
+        "Gender": 1,
+        "Color1": 2,
+        "Color2": 1,
+        "Color3": 0,
+        "MaturitySize": 2,
+        "FurLength": 1,
+        "Vaccinated": 2,
+        "Dewormed": 2,
+        "Sterilized": 2,
+        "Health": 1,
+        "Quantity": 1,
+        "Fee": 0,
+        "State": 41330,
+        "VideoAmt": 0,
+        "Description": "Classic brown tabby cat in Taiping, Perak. Gentle around people; needs deworming, vaccination, and brighter framing.",
+        "PhotoAmt": 1.0
+      },
+      "model_a_intrinsic_risk": 0.4478,
+      "capacity_adjusted_risk": 0.5606,
+      "risk_tier": "CRITICAL",
+      "expected_days_in_care": 82.1,
+      "monthly_care_myr": 120.0,
+      "medical_voucher_gap_myr": 155.0,
+      "total_care_gap_myr": 483.49,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.3147,
+        "delta_risk": -0.1332,
+        "est_days_saved": 16.4,
+        "est_myr_saved": 65.6
+      },
+      "milestones": [
+        {
+          "id": "deworm",
+          "label": "Deworming Voucher",
+          "label_bm": "Baucar Ubat Cacing",
+          "amount_myr": 15
+        },
+        {
+          "id": "vaccine",
+          "label": "Core Vaccination",
+          "label_bm": "Vaksinasi Asas",
+          "amount_myr": 45
+        },
+        {
+          "id": "sterilize",
+          "label": "Spay/Neuter Welfare Voucher",
+          "label_bm": "Baucar Pemandulan",
+          "amount_myr": 95
+        },
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 30
+        }
+      ]
+    },
+    {
+      "twin_id": "MY-TWIN-16",
+      "name": "Comot",
+      "species": "Cat",
+      "breed_name": "Domestic Short Hair",
+      "color_name": "Gray",
+      "color_group": "Light/Gray",
+      "state_name": "Melaka",
+      "age_months": 11,
+      "age_band": "young",
+      "rescuer_tier": "solo_1",
+      "rescuer_tier_label": "Solo Independent Rescuer (1 pet)",
+      "bio_en": "Grey-black street rescue cat in Melaka. Currently 0 photos and very short bio; urgent listing optimization candidate.",
+      "bio_bm": "Kucing kelabu hitam diselamatkan di Melaka. Masih tiada gambar dan penerangan sangat ringkas.",
+      "listing_input": {
+        "Type": 2,
+        "Name": "Comot",
+        "Age": 11,
+        "Breed1": 266,
+        "Breed2": 0,
+        "Gender": 2,
+        "Color1": 6,
+        "Color2": 1,
+        "Color3": 0,
+        "MaturitySize": 2,
+        "FurLength": 1,
+        "Vaccinated": 3,
+        "Dewormed": 3,
+        "Sterilized": 3,
+        "Health": 1,
+        "Quantity": 1,
+        "Fee": 0,
+        "State": 41324,
+        "VideoAmt": 0,
+        "Description": "Grey-black street rescue cat in Melaka. Currently 0 photos and very short bio; urgent listing optimization candidate.",
+        "PhotoAmt": 0.0
+      },
+      "model_a_intrinsic_risk": 0.8398,
+      "capacity_adjusted_risk": 0.8919,
+      "risk_tier": "CRITICAL",
+      "expected_days_in_care": 131.7,
+      "monthly_care_myr": 120.0,
+      "medical_voucher_gap_myr": 155.0,
+      "total_care_gap_myr": 681.94,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.3449,
+        "delta_risk": -0.4949,
+        "est_days_saved": 61.0,
+        "est_myr_saved": 243.9
+      },
+      "milestones": [
+        {
+          "id": "deworm",
+          "label": "Deworming Voucher",
+          "label_bm": "Baucar Ubat Cacing",
+          "amount_myr": 15
+        },
+        {
+          "id": "vaccine",
+          "label": "Core Vaccination",
+          "label_bm": "Vaksinasi Asas",
+          "amount_myr": 45
+        },
+        {
+          "id": "sterilize",
+          "label": "Spay/Neuter Welfare Voucher",
+          "label_bm": "Baucar Pemandulan",
+          "amount_myr": 95
+        },
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 30
+        }
+      ]
+    },
+    {
+      "twin_id": "MY-TWIN-17",
+      "name": "Kiko",
+      "species": "Dog",
+      "breed_name": "Mixed Breed",
+      "color_name": "Black",
+      "color_group": "Black",
+      "state_name": "Selangor",
+      "age_months": 8,
+      "age_band": "young",
+      "rescuer_tier": "micro_2_5",
+      "rescuer_tier_label": "Small Independent Rescuer (2-5 pets)",
+      "bio_en": "Bonded pair of black-and-white teenage puppies in Kajang, Selangor. Multi-pet listings wait significantly longer.",
+      "bio_bm": "Pasangan anak anjing hitam putih di Kajang, Selangor. Penyenaraian pasangan lebih sukar mendapat adopter.",
+      "listing_input": {
+        "Type": 1,
+        "Name": "Kiko",
+        "Age": 8,
+        "Breed1": 307,
+        "Breed2": 0,
+        "Gender": 1,
+        "Color1": 1,
+        "Color2": 7,
+        "Color3": 0,
+        "MaturitySize": 2,
+        "FurLength": 1,
+        "Vaccinated": 2,
+        "Dewormed": 2,
+        "Sterilized": 2,
+        "Health": 1,
+        "Quantity": 2,
+        "Fee": 0,
+        "State": 41326,
+        "VideoAmt": 0,
+        "Description": "Bonded pair of black-and-white teenage puppies in Kajang, Selangor. Multi-pet listings wait significantly longer.",
+        "PhotoAmt": 2.0
+      },
+      "model_a_intrinsic_risk": 0.6166,
+      "capacity_adjusted_risk": 0.6306,
+      "risk_tier": "CRITICAL",
+      "expected_days_in_care": 103.5,
+      "monthly_care_myr": 195.0,
+      "medical_voucher_gap_myr": 220.0,
+      "total_care_gap_myr": 892.63,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.5661,
+        "delta_risk": -0.0505,
+        "est_days_saved": 6.2,
+        "est_myr_saved": 40.4
+      },
+      "milestones": [
+        {
+          "id": "deworm",
+          "label": "Deworming Voucher",
+          "label_bm": "Baucar Ubat Cacing",
+          "amount_myr": 15
+        },
+        {
+          "id": "vaccine",
+          "label": "Core Vaccination",
+          "label_bm": "Vaksinasi Asas",
+          "amount_myr": 45
+        },
+        {
+          "id": "sterilize",
+          "label": "Spay/Neuter Welfare Voucher",
+          "label_bm": "Baucar Pemandulan",
+          "amount_myr": 160
+        },
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 45
+        }
+      ]
+    },
+    {
+      "twin_id": "MY-TWIN-18",
+      "name": "Tofu",
+      "species": "Cat",
+      "breed_name": "Domestic Medium Hair",
+      "color_name": "Cream",
+      "color_group": "Light/Gray",
+      "state_name": "Kuala Lumpur",
+      "age_months": 6,
+      "age_band": "baby",
+      "rescuer_tier": "solo_1",
+      "rescuer_tier_label": "Solo Independent Rescuer (1 pet)",
+      "bio_en": "Cream-white fluffy juvenile cat in Bangsar, KL. Ready for vaccination and spay voucher escrow.",
+      "bio_bm": "Kucing muda krim putih berbulu gebu di Bangsar, KL. Sedia untuk baucar vaksin dan pemandulan.",
+      "listing_input": {
+        "Type": 2,
+        "Name": "Tofu",
+        "Age": 6,
+        "Breed1": 265,
+        "Breed2": 0,
+        "Gender": 2,
+        "Color1": 5,
+        "Color2": 7,
+        "Color3": 0,
+        "MaturitySize": 1,
+        "FurLength": 2,
+        "Vaccinated": 2,
+        "Dewormed": 1,
+        "Sterilized": 2,
+        "Health": 1,
+        "Quantity": 1,
+        "Fee": 0,
+        "State": 41401,
+        "VideoAmt": 0,
+        "Description": "Cream-white fluffy juvenile cat in Bangsar, KL. Ready for vaccination and spay voucher escrow.",
+        "PhotoAmt": 2.0
+      },
+      "model_a_intrinsic_risk": 0.3469,
+      "capacity_adjusted_risk": 0.4552,
+      "risk_tier": "HIGH",
+      "expected_days_in_care": 69.3,
+      "monthly_care_myr": 120.0,
+      "medical_voucher_gap_myr": 140.0,
+      "total_care_gap_myr": 417.39,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.1991,
+        "delta_risk": -0.1478,
+        "est_days_saved": 18.2,
+        "est_myr_saved": 72.8
+      },
+      "milestones": [
+        {
+          "id": "vaccine",
+          "label": "Core Vaccination",
+          "label_bm": "Vaksinasi Asas",
+          "amount_myr": 45
+        },
+        {
+          "id": "sterilize",
+          "label": "Spay/Neuter Welfare Voucher",
+          "label_bm": "Baucar Pemandulan",
+          "amount_myr": 95
+        },
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 30
+        }
+      ]
+    },
+    {
+      "twin_id": "MY-TWIN-19",
+      "name": "Gula",
+      "species": "Dog",
+      "breed_name": "Mixed Breed",
+      "color_name": "Yellow",
+      "color_group": "Golden/Yellow",
+      "state_name": "Negeri Sembilan",
+      "age_months": 28,
+      "age_band": "adult",
+      "rescuer_tier": "solo_1",
+      "rescuer_tier_label": "Solo Independent Rescuer (1 pet)",
+      "bio_en": "Yellow-tan sweet female dog in Seremban, Negeri Sembilan. Quiet watcher needing vet verification and daylight portraits.",
+      "bio_bm": "Anjing betina kuning coklat di Seremban, Negeri Sembilan. Tenang dan perlukan semakan vet.",
+      "listing_input": {
+        "Type": 1,
+        "Name": "Gula",
+        "Age": 28,
+        "Breed1": 307,
+        "Breed2": 0,
+        "Gender": 2,
+        "Color1": 4,
+        "Color2": 2,
+        "Color3": 0,
+        "MaturitySize": 2,
+        "FurLength": 1,
+        "Vaccinated": 3,
+        "Dewormed": 2,
+        "Sterilized": 2,
+        "Health": 1,
+        "Quantity": 1,
+        "Fee": 0,
+        "State": 41332,
+        "VideoAmt": 0,
+        "Description": "Yellow-tan sweet female dog in Seremban, Negeri Sembilan. Quiet watcher needing vet verification and daylight portraits.",
+        "PhotoAmt": 1.0
+      },
+      "model_a_intrinsic_risk": 0.7011,
+      "capacity_adjusted_risk": 0.7867,
+      "risk_tier": "CRITICAL",
+      "expected_days_in_care": 114.2,
+      "monthly_care_myr": 195.0,
+      "medical_voucher_gap_myr": 220.0,
+      "total_care_gap_myr": 962.12,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.5784,
+        "delta_risk": -0.1227,
+        "est_days_saved": 15.1,
+        "est_myr_saved": 98.2
+      },
+      "milestones": [
+        {
+          "id": "deworm",
+          "label": "Deworming Voucher",
+          "label_bm": "Baucar Ubat Cacing",
+          "amount_myr": 15
+        },
+        {
+          "id": "vaccine",
+          "label": "Core Vaccination",
+          "label_bm": "Vaksinasi Asas",
+          "amount_myr": 45
+        },
+        {
+          "id": "sterilize",
+          "label": "Spay/Neuter Welfare Voucher",
+          "label_bm": "Baucar Pemandulan",
+          "amount_myr": 160
+        },
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 45
+        }
+      ]
+    },
+    {
+      "twin_id": "MY-TWIN-20",
+      "name": "Santan",
+      "species": "Cat",
+      "breed_name": "Domestic Long Hair",
+      "color_name": "White",
+      "color_group": "Light/Gray",
+      "state_name": "Selangor",
+      "age_months": 36,
+      "age_band": "adult",
+      "rescuer_tier": "micro_2_5",
+      "rescuer_tier_label": "Small Independent Rescuer (2-5 pets)",
+      "bio_en": "Long-haired white adult cat in Puchong, Selangor. Adoption fee MYR 100 plus adult age slows inquiries.",
+      "bio_bm": "Kucing dewasa putih berbulu panjang di Puchong, Selangor. Perlukan pemilik penyayang untuk penjagaan bulu.",
+      "listing_input": {
+        "Type": 2,
+        "Name": "Santan",
+        "Age": 36,
+        "Breed1": 264,
+        "Breed2": 0,
+        "Gender": 2,
+        "Color1": 7,
+        "Color2": 5,
+        "Color3": 0,
+        "MaturitySize": 2,
+        "FurLength": 3,
+        "Vaccinated": 1,
+        "Dewormed": 1,
+        "Sterilized": 1,
+        "Health": 1,
+        "Quantity": 1,
+        "Fee": 100,
+        "State": 41326,
+        "VideoAmt": 0,
+        "Description": "Long-haired white adult cat in Puchong, Selangor. Adoption fee MYR 100 plus adult age slows inquiries.",
+        "PhotoAmt": 2.0
+      },
+      "model_a_intrinsic_risk": 0.212,
+      "capacity_adjusted_risk": 0.2221,
+      "risk_tier": "ELEVATED",
+      "expected_days_in_care": 52.3,
+      "monthly_care_myr": 120.0,
+      "medical_voucher_gap_myr": 0.0,
+      "total_care_gap_myr": 209.11,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.1862,
+        "delta_risk": -0.0258,
+        "est_days_saved": 3.2,
+        "est_myr_saved": 12.7
+      },
+      "milestones": [
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 30
+        }
+      ]
+    },
+    {
+      "twin_id": "MY-TWIN-21",
+      "name": "Pepper",
+      "species": "Dog",
+      "breed_name": "Mixed Breed",
+      "color_name": "Black",
+      "color_group": "Black",
+      "state_name": "Pulau Pinang",
+      "age_months": 72,
+      "age_band": "senior",
+      "rescuer_tier": "mid_shelter_21_50",
+      "rescuer_tier_label": "Medium Shelter (21-50 pets)",
+      "bio_en": "Gentle 6-year-old grey-muzzled black dog in Penang shelter with mild healed paw limp. High priority for care sponsorship.",
+      "bio_bm": "Anjing hitam senior 6 tahun di Pulau Pinang yang sangat jinak. Keutamaan tinggi untuk tajaan penjagaan.",
+      "listing_input": {
+        "Type": 1,
+        "Name": "Pepper",
+        "Age": 72,
+        "Breed1": 307,
+        "Breed2": 0,
+        "Gender": 1,
+        "Color1": 1,
+        "Color2": 6,
+        "Color3": 0,
+        "MaturitySize": 2,
+        "FurLength": 1,
+        "Vaccinated": 1,
+        "Dewormed": 1,
+        "Sterilized": 1,
+        "Health": 2,
+        "Quantity": 1,
+        "Fee": 0,
+        "State": 41327,
+        "VideoAmt": 0,
+        "Description": "Gentle 6-year-old grey-muzzled black dog in Penang shelter with mild healed paw limp. High priority for care sponsorship.",
+        "PhotoAmt": 2.0
+      },
+      "model_a_intrinsic_risk": 0.6953,
+      "capacity_adjusted_risk": 0.6667,
+      "risk_tier": "CRITICAL",
+      "expected_days_in_care": 113.4,
+      "monthly_care_myr": 195.0,
+      "medical_voucher_gap_myr": 0.0,
+      "total_care_gap_myr": 737.36,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.584,
+        "delta_risk": -0.1113,
+        "est_days_saved": 13.7,
+        "est_myr_saved": 89.1
+      },
+      "milestones": [
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 45
+        }
+      ]
+    },
+    {
+      "twin_id": "MY-TWIN-22",
+      "name": "Shadow",
+      "species": "Dog",
+      "breed_name": "Mixed Breed",
+      "color_name": "Black",
+      "color_group": "Black",
+      "state_name": "Johor",
+      "age_months": 24,
+      "age_band": "adult",
+      "rescuer_tier": "foster_6_20",
+      "rescuer_tier_label": "Foster Group / Rescue Team (6-20 pets)",
+      "bio_en": "Athletic all-black adult dog in Skudai, Johor. Smart and eager to learn; needs vaccination and sharp outdoor photos.",
+      "bio_bm": "Anjing hitam dewasa yang aktif di Skudai, Johor. Bijak dan cepat belajar.",
+      "listing_input": {
+        "Type": 1,
+        "Name": "Shadow",
+        "Age": 24,
+        "Breed1": 307,
+        "Breed2": 0,
+        "Gender": 1,
+        "Color1": 1,
+        "Color2": 0,
+        "Color3": 0,
+        "MaturitySize": 3,
+        "FurLength": 1,
+        "Vaccinated": 2,
+        "Dewormed": 1,
+        "Sterilized": 2,
+        "Health": 1,
+        "Quantity": 1,
+        "Fee": 0,
+        "State": 41336,
+        "VideoAmt": 0,
+        "Description": "Athletic all-black adult dog in Skudai, Johor. Smart and eager to learn; needs vaccination and sharp outdoor photos.",
+        "PhotoAmt": 1.0
+      },
+      "model_a_intrinsic_risk": 0.5163,
+      "capacity_adjusted_risk": 0.4417,
+      "risk_tier": "HIGH",
+      "expected_days_in_care": 90.8,
+      "monthly_care_myr": 240.0,
+      "medical_voucher_gap_myr": 205.0,
+      "total_care_gap_myr": 931.36,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.3681,
+        "delta_risk": -0.1483,
+        "est_days_saved": 18.3,
+        "est_myr_saved": 146.1
+      },
+      "milestones": [
+        {
+          "id": "vaccine",
+          "label": "Core Vaccination",
+          "label_bm": "Vaksinasi Asas",
+          "amount_myr": 45
+        },
+        {
+          "id": "sterilize",
+          "label": "Spay/Neuter Welfare Voucher",
+          "label_bm": "Baucar Pemandulan",
+          "amount_myr": 160
+        },
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 45
+        }
+      ]
+    },
+    {
+      "twin_id": "MY-TWIN-23",
+      "name": "Sunny",
+      "species": "Dog",
+      "breed_name": "Mixed Breed",
+      "color_name": "Golden",
+      "color_group": "Golden/Yellow",
+      "state_name": "Sabah",
+      "age_months": 16,
+      "age_band": "young",
+      "rescuer_tier": "solo_1",
+      "rescuer_tier_label": "Solo Independent Rescuer (1 pet)",
+      "bio_en": "Golden-white friendly stray in Kota Kinabalu, Sabah. Waiting over 4 months with only 1 dim indoor photo.",
+      "bio_bm": "Anjing keemasan mesra di Kota Kinabalu, Sabah. Menunggu lebih 4 bulan dengan hanya 1 gambar malap.",
+      "listing_input": {
+        "Type": 1,
+        "Name": "Sunny",
+        "Age": 16,
+        "Breed1": 307,
+        "Breed2": 0,
+        "Gender": 2,
+        "Color1": 3,
+        "Color2": 7,
+        "Color3": 0,
+        "MaturitySize": 2,
+        "FurLength": 1,
+        "Vaccinated": 2,
+        "Dewormed": 2,
+        "Sterilized": 2,
+        "Health": 1,
+        "Quantity": 1,
+        "Fee": 0,
+        "State": 41345,
+        "VideoAmt": 0,
+        "Description": "Golden-white friendly stray in Kota Kinabalu, Sabah. Waiting over 4 months with only 1 dim indoor photo.",
+        "PhotoAmt": 1.0
+      },
+      "model_a_intrinsic_risk": 0.6854,
+      "capacity_adjusted_risk": 0.7741,
+      "risk_tier": "CRITICAL",
+      "expected_days_in_care": 112.2,
+      "monthly_care_myr": 195.0,
+      "medical_voucher_gap_myr": 220.0,
+      "total_care_gap_myr": 949.27,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.4625,
+        "delta_risk": -0.223,
+        "est_days_saved": 27.5,
+        "est_myr_saved": 178.6
+      },
+      "milestones": [
+        {
+          "id": "deworm",
+          "label": "Deworming Voucher",
+          "label_bm": "Baucar Ubat Cacing",
+          "amount_myr": 15
+        },
+        {
+          "id": "vaccine",
+          "label": "Core Vaccination",
+          "label_bm": "Vaksinasi Asas",
+          "amount_myr": 45
+        },
+        {
+          "id": "sterilize",
+          "label": "Spay/Neuter Welfare Voucher",
+          "label_bm": "Baucar Pemandulan",
+          "amount_myr": 160
+        },
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 45
+        }
+      ]
+    },
+    {
+      "twin_id": "MY-TWIN-24",
+      "name": "Luna",
+      "species": "Cat",
+      "breed_name": "Domestic Short Hair",
+      "color_name": "Black",
+      "color_group": "Black",
+      "state_name": "Kuala Lumpur",
+      "age_months": 20,
+      "age_band": "adult",
+      "rescuer_tier": "micro_2_5",
+      "rescuer_tier_label": "Small Independent Rescuer (2-5 pets)",
+      "bio_en": "Glossy black indoor cat in Setapak, KL. Already sterilized and vaccinated, simply needs better portrait lighting.",
+      "bio_bm": "Kucing hitam berkilat di Setapak, KL. Sudah divaksin dan dimandulkan, cuma perlukan gambar lebih terang.",
+      "listing_input": {
+        "Type": 2,
+        "Name": "Luna",
+        "Age": 20,
+        "Breed1": 266,
+        "Breed2": 0,
+        "Gender": 2,
+        "Color1": 1,
+        "Color2": 0,
+        "Color3": 0,
+        "MaturitySize": 2,
+        "FurLength": 1,
+        "Vaccinated": 1,
+        "Dewormed": 1,
+        "Sterilized": 1,
+        "Health": 1,
+        "Quantity": 1,
+        "Fee": 0,
+        "State": 41401,
+        "VideoAmt": 0,
+        "Description": "Glossy black indoor cat in Setapak, KL. Already sterilized and vaccinated, simply needs better portrait lighting.",
+        "PhotoAmt": 2.0
+      },
+      "model_a_intrinsic_risk": 0.5306,
+      "capacity_adjusted_risk": 0.5454,
+      "risk_tier": "HIGH",
+      "expected_days_in_care": 92.6,
+      "monthly_care_myr": 120.0,
+      "medical_voucher_gap_myr": 0.0,
+      "total_care_gap_myr": 370.39,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.4189,
+        "delta_risk": -0.1117,
+        "est_days_saved": 13.8,
+        "est_myr_saved": 55.0
+      },
+      "milestones": [
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 30
+        }
+      ]
+    },
+    {
+      "twin_id": "MY-TWIN-25",
+      "name": "Bintang",
+      "species": "Dog",
+      "breed_name": "Mixed Breed",
+      "color_name": "Brown",
+      "color_group": "Brown",
+      "state_name": "Pahang",
+      "age_months": 9,
+      "age_band": "young",
+      "rescuer_tier": "solo_1",
+      "rescuer_tier_label": "Solo Independent Rescuer (1 pet)",
+      "bio_en": "Young brown-white dog rescued near Kuantan, Pahang. Friendly tail-wagger needing starter deworming + vaccination.",
+      "bio_bm": "Anjing muda coklat putih di Kuantan, Pahang. Sangat mesra; perlukan ubat cacing dan vaksin.",
+      "listing_input": {
+        "Type": 1,
+        "Name": "Bintang",
+        "Age": 9,
+        "Breed1": 307,
+        "Breed2": 0,
+        "Gender": 1,
+        "Color1": 2,
+        "Color2": 7,
+        "Color3": 0,
+        "MaturitySize": 2,
+        "FurLength": 1,
+        "Vaccinated": 2,
+        "Dewormed": 2,
+        "Sterilized": 2,
+        "Health": 1,
+        "Quantity": 1,
+        "Fee": 0,
+        "State": 41335,
+        "VideoAmt": 0,
+        "Description": "Young brown-white dog rescued near Kuantan, Pahang. Friendly tail-wagger needing starter deworming + vaccination.",
+        "PhotoAmt": 1.0
+      },
+      "model_a_intrinsic_risk": 0.683,
+      "capacity_adjusted_risk": 0.7722,
+      "risk_tier": "CRITICAL",
+      "expected_days_in_care": 111.9,
+      "monthly_care_myr": 195.0,
+      "medical_voucher_gap_myr": 220.0,
+      "total_care_gap_myr": 947.26,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.448,
+        "delta_risk": -0.235,
+        "est_days_saved": 28.9,
+        "est_myr_saved": 188.2
+      },
+      "milestones": [
+        {
+          "id": "deworm",
+          "label": "Deworming Voucher",
+          "label_bm": "Baucar Ubat Cacing",
+          "amount_myr": 15
+        },
+        {
+          "id": "vaccine",
+          "label": "Core Vaccination",
+          "label_bm": "Vaksinasi Asas",
+          "amount_myr": 45
+        },
+        {
+          "id": "sterilize",
+          "label": "Spay/Neuter Welfare Voucher",
+          "label_bm": "Baucar Pemandulan",
+          "amount_myr": 160
+        },
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 45
+        }
+      ]
+    },
+    {
+      "twin_id": "MY-TWIN-26",
+      "name": "Cinnamon",
+      "species": "Cat",
+      "breed_name": "Domestic Medium Hair",
+      "color_name": "Brown",
+      "color_group": "Brown",
+      "state_name": "Selangor",
+      "age_months": 48,
+      "age_band": "adult",
+      "rescuer_tier": "solo_1",
+      "rescuer_tier_label": "Solo Independent Rescuer (1 pet)",
+      "bio_en": "4-year-old brown-gold tortoiseshell cat in Ampang, Selangor. Shy with strangers, deeply affectionate once bonded.",
+      "bio_bm": "Kucing betina coklat emas 4 tahun di Ampang, Selangor. Pemalu tetapi sangat setia.",
+      "listing_input": {
+        "Type": 2,
+        "Name": "Cinnamon",
+        "Age": 48,
+        "Breed1": 265,
+        "Breed2": 0,
+        "Gender": 2,
+        "Color1": 2,
+        "Color2": 3,
+        "Color3": 0,
+        "MaturitySize": 2,
+        "FurLength": 2,
+        "Vaccinated": 3,
+        "Dewormed": 2,
+        "Sterilized": 2,
+        "Health": 1,
+        "Quantity": 1,
+        "Fee": 0,
+        "State": 41326,
+        "VideoAmt": 0,
+        "Description": "4-year-old brown-gold tortoiseshell cat in Ampang, Selangor. Shy with strangers, deeply affectionate once bonded.",
+        "PhotoAmt": 1.0
+      },
+      "model_a_intrinsic_risk": 0.4747,
+      "capacity_adjusted_risk": 0.587,
+      "risk_tier": "CRITICAL",
+      "expected_days_in_care": 85.5,
+      "monthly_care_myr": 120.0,
+      "medical_voucher_gap_myr": 155.0,
+      "total_care_gap_myr": 497.08,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.2996,
+        "delta_risk": -0.175,
+        "est_days_saved": 21.6,
+        "est_myr_saved": 86.3
+      },
+      "milestones": [
+        {
+          "id": "deworm",
+          "label": "Deworming Voucher",
+          "label_bm": "Baucar Ubat Cacing",
+          "amount_myr": 15
+        },
+        {
+          "id": "vaccine",
+          "label": "Core Vaccination",
+          "label_bm": "Vaksinasi Asas",
+          "amount_myr": 45
+        },
+        {
+          "id": "sterilize",
+          "label": "Spay/Neuter Welfare Voucher",
+          "label_bm": "Baucar Pemandulan",
+          "amount_myr": 95
+        },
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 30
+        }
+      ]
+    },
+    {
+      "twin_id": "MY-TWIN-27",
+      "name": "Bubu",
+      "species": "Dog",
+      "breed_name": "Mixed Breed",
+      "color_name": "Gray",
+      "color_group": "Light/Gray",
+      "state_name": "Kuala Lumpur",
+      "age_months": 14,
+      "age_band": "young",
+      "rescuer_tier": "solo_1",
+      "rescuer_tier_label": "Solo Independent Rescuer (1 pet)",
+      "bio_en": "Grey-white medium dog rescued in Kepong, KL. Energetic walker looking for vet milestone sponsorship.",
+      "bio_bm": "Anjing kelabu putih di Kepong, KL. Suka bersiar-siar dan perlukan tajaan vaksin.",
+      "listing_input": {
+        "Type": 1,
+        "Name": "Bubu",
+        "Age": 14,
+        "Breed1": 307,
+        "Breed2": 0,
+        "Gender": 1,
+        "Color1": 6,
+        "Color2": 7,
+        "Color3": 0,
+        "MaturitySize": 2,
+        "FurLength": 1,
+        "Vaccinated": 2,
+        "Dewormed": 2,
+        "Sterilized": 2,
+        "Health": 1,
+        "Quantity": 1,
+        "Fee": 0,
+        "State": 41401,
+        "VideoAmt": 0,
+        "Description": "Grey-white medium dog rescued in Kepong, KL. Energetic walker looking for vet milestone sponsorship.",
+        "PhotoAmt": 1.0
+      },
+      "model_a_intrinsic_risk": 0.5739,
+      "capacity_adjusted_risk": 0.6794,
+      "risk_tier": "CRITICAL",
+      "expected_days_in_care": 98.1,
+      "monthly_care_myr": 195.0,
+      "medical_voucher_gap_myr": 220.0,
+      "total_care_gap_myr": 857.55,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.3855,
+        "delta_risk": -0.1884,
+        "est_days_saved": 23.2,
+        "est_myr_saved": 150.9
+      },
+      "milestones": [
+        {
+          "id": "deworm",
+          "label": "Deworming Voucher",
+          "label_bm": "Baucar Ubat Cacing",
+          "amount_myr": 15
+        },
+        {
+          "id": "vaccine",
+          "label": "Core Vaccination",
+          "label_bm": "Vaksinasi Asas",
+          "amount_myr": 45
+        },
+        {
+          "id": "sterilize",
+          "label": "Spay/Neuter Welfare Voucher",
+          "label_bm": "Baucar Pemandulan",
+          "amount_myr": 160
+        },
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 45
+        }
+      ]
+    },
+    {
+      "twin_id": "MY-TWIN-28",
+      "name": "Manja",
+      "species": "Cat",
+      "breed_name": "Domestic Short Hair",
+      "color_name": "Golden",
+      "color_group": "Golden/Yellow",
+      "state_name": "Pulau Pinang",
+      "age_months": 16,
+      "age_band": "young",
+      "rescuer_tier": "micro_2_5",
+      "rescuer_tier_label": "Small Independent Rescuer (2-5 pets)",
+      "bio_en": "Bonded ginger-cream sister cats in George Town, Penang. Quiet indoor duo needing spay/neuter vouchers.",
+      "bio_bm": "Pasangan kucing adik-beradik oren krim di George Town, Pulau Pinang. Perlukan baucar pemandulan.",
+      "listing_input": {
+        "Type": 2,
+        "Name": "Manja",
+        "Age": 16,
+        "Breed1": 266,
+        "Breed2": 0,
+        "Gender": 2,
+        "Color1": 3,
+        "Color2": 4,
+        "Color3": 0,
+        "MaturitySize": 2,
+        "FurLength": 1,
+        "Vaccinated": 2,
+        "Dewormed": 1,
+        "Sterilized": 2,
+        "Health": 1,
+        "Quantity": 2,
+        "Fee": 0,
+        "State": 41327,
+        "VideoAmt": 0,
+        "Description": "Bonded ginger-cream sister cats in George Town, Penang. Quiet indoor duo needing spay/neuter vouchers.",
+        "PhotoAmt": 1.0
+      },
+      "model_a_intrinsic_risk": 0.4583,
+      "capacity_adjusted_risk": 0.4731,
+      "risk_tier": "HIGH",
+      "expected_days_in_care": 83.4,
+      "monthly_care_myr": 120.0,
+      "medical_voucher_gap_myr": 140.0,
+      "total_care_gap_myr": 473.8,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.4303,
+        "delta_risk": -0.028,
+        "est_days_saved": 3.4,
+        "est_myr_saved": 13.8
+      },
+      "milestones": [
+        {
+          "id": "vaccine",
+          "label": "Core Vaccination",
+          "label_bm": "Vaksinasi Asas",
+          "amount_myr": 45
+        },
+        {
+          "id": "sterilize",
+          "label": "Spay/Neuter Welfare Voucher",
+          "label_bm": "Baucar Pemandulan",
+          "amount_myr": 95
+        },
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 30
+        }
+      ]
+    },
+    {
+      "twin_id": "MY-TWIN-29",
+      "name": "Nasi",
+      "species": "Dog",
+      "breed_name": "Mixed Breed",
+      "color_name": "Cream",
+      "color_group": "Light/Gray",
+      "state_name": "Johor",
+      "age_months": 30,
+      "age_band": "adult",
+      "rescuer_tier": "solo_1",
+      "rescuer_tier_label": "Solo Independent Rescuer (1 pet)",
+      "bio_en": "Cream-white gentle giant in Batu Pahat, Johor. Calm temperament; medical history unverified and sparse listing.",
+      "bio_bm": "Anjing besar berwarna krim putih yang lembut di Batu Pahat, Johor. Rekod perubatan belum disahkan.",
+      "listing_input": {
+        "Type": 1,
+        "Name": "Nasi",
+        "Age": 30,
+        "Breed1": 307,
+        "Breed2": 0,
+        "Gender": 1,
+        "Color1": 5,
+        "Color2": 7,
+        "Color3": 0,
+        "MaturitySize": 3,
+        "FurLength": 1,
+        "Vaccinated": 3,
+        "Dewormed": 3,
+        "Sterilized": 2,
+        "Health": 1,
+        "Quantity": 1,
+        "Fee": 0,
+        "State": 41336,
+        "VideoAmt": 0,
+        "Description": "Cream-white gentle giant in Batu Pahat, Johor. Calm temperament; medical history unverified and sparse listing.",
+        "PhotoAmt": 1.0
+      },
+      "model_a_intrinsic_risk": 0.535,
+      "capacity_adjusted_risk": 0.6441,
+      "risk_tier": "CRITICAL",
+      "expected_days_in_care": 93.2,
+      "monthly_care_myr": 240.0,
+      "medical_voucher_gap_myr": 220.0,
+      "total_care_gap_myr": 965.24,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.3851,
+        "delta_risk": -0.1499,
+        "est_days_saved": 18.5,
+        "est_myr_saved": 147.8
+      },
+      "milestones": [
+        {
+          "id": "deworm",
+          "label": "Deworming Voucher",
+          "label_bm": "Baucar Ubat Cacing",
+          "amount_myr": 15
+        },
+        {
+          "id": "vaccine",
+          "label": "Core Vaccination",
+          "label_bm": "Vaksinasi Asas",
+          "amount_myr": 45
+        },
+        {
+          "id": "sterilize",
+          "label": "Spay/Neuter Welfare Voucher",
+          "label_bm": "Baucar Pemandulan",
+          "amount_myr": 160
+        },
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 45
+        }
+      ]
+    },
+    {
+      "twin_id": "MY-TWIN-30",
+      "name": "Batu",
+      "species": "Dog",
+      "breed_name": "Mixed Breed",
+      "color_name": "Brown",
+      "color_group": "Brown",
+      "state_name": "Selangor",
+      "age_months": 84,
+      "age_band": "senior",
+      "rescuer_tier": "mid_shelter_21_50",
+      "rescuer_tier_label": "Medium Shelter (21-50 pets)",
+      "bio_en": "Beloved 7-year-old senior brown-black sanctuary dog in Rawang, Selangor. Needs monthly food & joint care micro-sponsorship.",
+      "bio_bm": "Anjing senior 7 tahun di Rawang, Selangor. Memerlukan tajaan makanan dan penjagaan bulanan.",
+      "listing_input": {
+        "Type": 1,
+        "Name": "Batu",
+        "Age": 84,
+        "Breed1": 307,
+        "Breed2": 0,
+        "Gender": 1,
+        "Color1": 2,
+        "Color2": 1,
+        "Color3": 0,
+        "MaturitySize": 3,
+        "FurLength": 1,
+        "Vaccinated": 1,
+        "Dewormed": 1,
+        "Sterilized": 1,
+        "Health": 2,
+        "Quantity": 1,
+        "Fee": 0,
+        "State": 41326,
+        "VideoAmt": 0,
+        "Description": "Beloved 7-year-old senior brown-black sanctuary dog in Rawang, Selangor. Needs monthly food & joint care micro-sponsorship.",
+        "PhotoAmt": 2.0
+      },
+      "model_a_intrinsic_risk": 0.6763,
+      "capacity_adjusted_risk": 0.6469,
+      "risk_tier": "CRITICAL",
+      "expected_days_in_care": 111.0,
+      "monthly_care_myr": 240.0,
+      "medical_voucher_gap_myr": 0.0,
+      "total_care_gap_myr": 888.3,
+      "uplift_preview": {
+        "upgraded_intrinsic_risk": 0.5896,
+        "delta_risk": -0.0867,
+        "est_days_saved": 10.7,
+        "est_myr_saved": 85.4
+      },
+      "milestones": [
+        {
+          "id": "care_7d",
+          "label": "7-Day Shelter Food & Care Pack",
+          "label_bm": "Pek Makanan & Penjagaan 7 Hari",
+          "amount_myr": 45
+        }
+      ]
+    }
+  ]
+}

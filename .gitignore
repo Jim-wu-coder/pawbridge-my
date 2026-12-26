@@ -13,7 +13,7 @@ __pycache__/
 .pytest_cache/
 
 # Raw Kaggle competition CSVs & local dataset dumps (never committed)
-data/
+/data/
 *.csv
 *.parquet
 *.zip
